@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="100%" fill="none">
+  <defs>
+    <linearGradient id="algoBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B132B" />
+      <stop offset="100%" stop-color="#1C2541" />
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="360" fill="url(#algoBg)"/>
+
+  <!-- Window Header -->
+  <rect x="30" y="25" width="540" height="30" rx="6" fill="#111D4A"/>
+  <circle cx="50" cy="40" r="4" fill="#EF4444"/>
+  <circle cx="65" cy="40" r="4" fill="#F59E0B"/>
+  <circle cx="80" cy="40" r="4" fill="#10B981"/>
+  <text x="300" y="44" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#94A3B8" text-anchor="middle">algovisual.engine &gt; Dijkstra &amp; A* Pathfinding</text>
+
+  <!-- Left: Tree / Graph Traversal -->
+  <g transform="translate(60, 90)">
+    <!-- Node connections -->
+    <line x1="100" y1="30" x2="50" y2="90" stroke="#38BDF8" stroke-width="2"/>
+    <line x1="100" y1="30" x2="150" y2="90" stroke="#D4AF37" stroke-width="2.5"/>
+    <line x1="50" y1="90" x2="25" y2="150" stroke="#334155" stroke-width="1.5"/>
+    <line x1="50" y1="90" x2="75" y2="150" stroke="#334155" stroke-width="1.5"/>
+    <line x1="150" y1="90" x2="130" y2="150" stroke="#D4AF37" stroke-width="2"/>
+    <line x1="150" y1="90" x2="175" y2="150" stroke="#22C55E" stroke-width="2"/>
+
+    <!-- Nodes -->
+    <circle cx="100" cy="30" r="18" fill="#1E293B" stroke="#38BDF8" stroke-width="2"/>
+    <text x="100" y="35" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700" fill="#F8FAFC" text-anchor="middle">ROOT</text>
+
+    <circle cx="50" cy="90" r="16" fill="#1E293B" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="50" y="94" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94A3B8" text-anchor="middle">L1</text>
+
+    <circle cx="150" cy="90" r="16" fill="#D4AF37" stroke="#F59E0B" stroke-width="2"/>
+    <text x="150" y="94" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#0F172A" text-anchor="middle">OPT</text>
+
+    <circle cx="25" cy="150" r="14" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+    <circle cx="75" cy="150" r="14" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+    <circle cx="130" cy="150" r="14" fill="#1E293B" stroke="#D4AF37" stroke-width="1.5"/>
+    <circle cx="175" cy="150" r="15" fill="#22C55E" stroke="#10B981" stroke-width="2"/>
+    <text x="175" y="154" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="700" fill="#0F172A" text-anchor="middle">DEST</text>
+  </g>
+
+  <!-- Right: Sorting Bar Visualizer -->
+  <g transform="translate(320, 95)">
+    <rect x="0" y="0" width="220" height="175" rx="8" fill="#0B132B" stroke="#334155" stroke-width="1"/>
+    <text x="15" y="24" font-family="'JetBrains Mono', monospace" font-size="11" fill="#94A3B8">QuickSort Array [16 items]</text>
+
+    <!-- Bars -->
+    <rect x="15" y="120" width="8" height="40" rx="2" fill="#334155"/>
+    <rect x="27" y="90" width="8" height="70" rx="2" fill="#334155"/>
+    <rect x="39" y="60" width="8" height="100" rx="2" fill="#38BDF8"/>
+    <rect x="51" y="110" width="8" height="50" rx="2" fill="#334155"/>
+    <rect x="63" y="45" width="8" height="115" rx="2" fill="#38BDF8"/>
+    <rect x="75" y="75" width="8" height="85" rx="2" fill="#334155"/>
+    <rect x="87" y="130" width="8" height="30" rx="2" fill="#334155"/>
+    <rect x="99" y="35" width="8" height="125" rx="2" fill="#D4AF37"/> <!-- Pivot -->
+    <rect x="111" y="80" width="8" height="80" rx="2" fill="#334155"/>
+    <rect x="123" y="100" width="8" height="60" rx="2" fill="#334155"/>
+    <rect x="135" y="50" width="8" height="110" rx="2" fill="#38BDF8"/>
+    <rect x="147" y="115" width="8" height="45" rx="2" fill="#334155"/>
+    <rect x="159" y="30" width="8" height="130" rx="2" fill="#22C55E"/>
+    <rect x="171" y="65" width="8" height="95" rx="2" fill="#334155"/>
+    <rect x="183" y="95" width="8" height="65" rx="2" fill="#334155"/>
+    <rect x="195" y="140" width="8" height="20" rx="2" fill="#334155"/>
+  </g>
+
+  <!-- Bottom Metric Strip -->
+  <rect x="40" y="295" width="520" height="40" rx="6" fill="#13233C" stroke="#1E293B" stroke-width="1"/>
+  <text x="60" y="320" font-family="'JetBrains Mono', monospace" font-size="11" fill="#D4AF37">Complexity: O(N log N)</text>
+  <text x="260" y="320" font-family="'JetBrains Mono', monospace" font-size="11" fill="#38BDF8">Comparisons: 1,428</text>
+  <text x="440" y="320" font-family="'JetBrains Mono', monospace" font-size="11" fill="#22C55E">60 FPS WebGL</text>
+</svg>

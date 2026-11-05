@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="100%" fill="none">
+  <defs>
+    <linearGradient id="ragBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A1128" />
+      <stop offset="100%" stop-color="#001F54" />
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="360" fill="url(#ragBg)"/>
+
+  <!-- Window Header -->
+  <rect x="30" y="25" width="540" height="30" rx="6" fill="#0C1B33"/>
+  <circle cx="50" cy="40" r="4" fill="#EF4444"/>
+  <circle cx="65" cy="40" r="4" fill="#F59E0B"/>
+  <circle cx="80" cy="40" r="4" fill="#10B981"/>
+  <text x="300" y="44" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#94A3B8" text-anchor="middle">NeuralQuery &gt; Hybrid Dense-Sparse Vector Retrieval Pipeline</text>
+
+  <!-- Flow Boxes -->
+  <!-- Step 1: User Query -->
+  <rect x="50" y="90" width="120" height="60" rx="8" fill="#13294B" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="110" y="115" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="600" fill="#F8FAFC" text-anchor="middle">User Query</text>
+  <text x="110" y="135" font-family="'JetBrains Mono', monospace" font-size="9" fill="#38BDF8" text-anchor="middle">FastAPI / SSE</text>
+
+  <!-- Arrow 1 -->
+  <line x1="170" y1="120" x2="220" y2="120" stroke="#D4AF37" stroke-width="2" stroke-dasharray="3 3"/>
+  <polygon points="220,120 213,116 213,124" fill="#D4AF37"/>
+
+  <!-- Step 2: Embedding & FAISS Vector Store -->
+  <rect x="220" y="80" width="160" height="80" rx="8" fill="#172554" stroke="#D4AF37" stroke-width="2"/>
+  <text x="300" y="105" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#D4AF37" text-anchor="middle">Hybrid RAG Core</text>
+  <text x="300" y="125" font-family="'JetBrains Mono', monospace" font-size="10" fill="#E2E8F0" text-anchor="middle">FAISS + BM25 Search</text>
+  <text x="300" y="145" font-family="'JetBrains Mono', monospace" font-size="9" fill="#94A3B8" text-anchor="middle">1536-dim Embeddings</text>
+
+  <!-- Arrow 2 -->
+  <line x1="380" y1="120" x2="430" y2="120" stroke="#38BDF8" stroke-width="2" stroke-dasharray="3 3"/>
+  <polygon points="430,120 423,116 423,124" fill="#38BDF8"/>
+
+  <!-- Step 3: LLM Context Augmentation -->
+  <rect x="430" y="90" width="120" height="60" rx="8" fill="#13294B" stroke="#10B981" stroke-width="1.5"/>
+  <text x="490" y="115" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="600" fill="#F8FAFC" text-anchor="middle">Synthesized Ans</text>
+  <text x="490" y="135" font-family="'JetBrains Mono', monospace" font-size="9" fill="#10B981" text-anchor="middle">Citations &amp; Proofs</text>
+
+  <!-- Bottom Visual: Similarity Vector Scatter Map -->
+  <rect x="50" y="185" width="500" height="135" rx="8" fill="#070E20" stroke="#1E293B" stroke-width="1"/>
+  <text x="70" y="210" font-family="'JetBrains Mono', monospace" font-size="11" fill="#94A3B8">Top-k Retrieved Chunks (Cosine Similarity &gt; 0.89)</text>
+
+  <!-- Scatter points -->
+  <circle cx="120" cy="265" r="4" fill="#334155"/>
+  <circle cx="160" cy="240" r="5" fill="#38BDF8"/>
+  <circle cx="210" cy="275" r="4" fill="#334155"/>
+  <circle cx="260" cy="245" r="7" fill="#D4AF37"/> <!-- Target -->
+  <circle cx="290" cy="235" r="6" fill="#D4AF37"/>
+  <circle cx="340" cy="280" r="4" fill="#334155"/>
+  <circle cx="410" cy="250" r="6" fill="#38BDF8"/>
+  <circle cx="470" cy="260" r="5" fill="#10B981"/>
+
+  <text x="260" y="230" font-family="'JetBrains Mono', monospace" font-size="9" fill="#D4AF37" text-anchor="middle">Rank #1 (0.942)</text>
+</svg>

@@ -1,0 +1,1215 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aarav V. Sharma | B.Tech in Computer Science & Engineering</title>
+  <meta name="description" content="Portfolio of Aarav V. Sharma - Final year B.Tech Computer Science student specializing in Distributed Systems, High-Performance Computing, and Full-Stack Engineering.">
+  <meta name="keywords" content="B.Tech, Computer Science, Portfolio, Software Engineer, Distributed Systems, C++, Python, Next.js, Algorithms">
+  <meta name="author" content="Aarav V. Sharma">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/crest.svg">
+
+  <!-- Google Fonts: Multi-Tier Professional Typographic System -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=JetBrains+Mono:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,600;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ======================================================================
+       Site Header & Classical Navigation
+       ====================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <!-- Monogram Brand -->
+      <a href="#hero" class="brand" aria-label="Home">
+        <img src="assets/crest.svg" alt="Academic Crest" class="brand-crest">
+        <div class="brand-text">
+          <span class="brand-name">AARAV <span>SHARMA</span></span>
+          <span class="brand-sub">B.Tech CSE • Class of '26</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#terminal" class="nav-link">Terminal</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Nav Actions (Theme Switcher, CV Button & Mobile Toggle) -->
+      <div class="nav-actions">
+        <!-- Theme Toggle -->
+        <button class="theme-toggle-btn" id="theme-toggle-btn" aria-label="Toggle Color Theme" title="Toggle Theme (Oxford Navy / Ivory Parchment)">
+          <span id="theme-icon">☀️</span>
+        </button>
+
+        <!-- View Resume Button -->
+        <button class="btn btn-academic" id="open-resume-btn">
+          <span>CURRICULUM VITAE</span>
+        </button>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation Menu">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====================================================================
+         Typography Showcase Ribbon (Deliberate Professional Font Pairing)
+         ==================================================================== -->
+    <aside class="typography-ribbon" aria-label="Typographic System Information">
+      <div class="container typography-ribbon-inner">
+        <div class="typography-ribbon-tag">
+          <span class="badge-status"><span class="pulse-dot"></span> OPEN FOR SDE ROLES</span>
+        </div>
+        <div class="typography-ribbon-tag font-mono">
+          <span>Typographic Rationale:</span>
+          <strong style="font-family: var(--font-display-crest);">Cinzel</strong> (Inscriptional) •
+          <strong style="font-family: var(--font-editorial);">Cormorant</strong> (Editorial) •
+          <strong style="font-family: var(--font-body);">Plus Jakarta</strong> (UI) •
+          <strong style="font-family: var(--font-mono);">JetBrains Mono</strong> (Code)
+        </div>
+        <div class="typography-ribbon-tag font-mono">
+          <span>CGPA: <strong>9.38/10.0</strong> (Top 3%)</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ====================================================================
+         Hero Section
+         ==================================================================== -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <!-- Hero Left Column -->
+        <div class="hero-content">
+          <div class="hero-meta-badges">
+            <span class="badge-academic">B.TECH CANDIDATE IN CSE</span>
+            <span class="badge-status"><span class="pulse-dot"></span> AVAILABLE FOR 2026/2027 ROLES</span>
+          </div>
+
+          <p class="hero-greeting">Salve &amp; Welcome — I Am</p>
+
+          <h1 class="hero-title">
+            <span class="name-highlight">Aarav V. Sharma</span>
+          </h1>
+
+          <!-- Typewriter Role Showcase -->
+          <div class="hero-typewriter-container" aria-live="polite">
+            <span>&gt; </span>
+            <span id="typewriter-text"></span>
+            <span class="typewriter-cursor"></span>
+          </div>
+
+          <p class="hero-bio">
+            Undergraduate software engineer bridging theoretical computer science with distributed, low-latency production systems. Passionate about concurrent programming, fault-tolerant consensus, and elegant software craft.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary">
+              <span>EXPLORE PROJECTS</span>
+              <span>→</span>
+            </a>
+            <a href="#terminal" class="btn btn-outline">
+              <span class="font-mono">&gt;_</span>
+              <span>DEV TERMINAL</span>
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <span>GET IN TOUCH</span>
+            </a>
+          </div>
+
+          <!-- Hero Academic Stats Row -->
+          <div class="hero-stats-row">
+            <div class="stat-item">
+              <span class="stat-value">9.38</span>
+              <span class="stat-label">Cumulative CGPA</span>
+              <span class="stat-sub">Scale of 10.0</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">650+</span>
+              <span class="stat-label">DSA &amp; CP Solved</span>
+              <span class="stat-sub">LeetCode Knight (2054)</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">8+</span>
+              <span class="stat-label">Production Builds</span>
+              <span class="stat-sub">Distributed &amp; Full-Stack</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">2x</span>
+              <span class="stat-label">Hackathons Won</span>
+              <span class="stat-sub">National 1st Place</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Right Column: Interactive Profile Inspector -->
+        <div class="hero-card-container">
+          <div class="terminal-card">
+            <div class="terminal-header">
+              <div class="terminal-dots">
+                <span class="terminal-dot red"></span>
+                <span class="terminal-dot yellow"></span>
+                <span class="terminal-dot green"></span>
+              </div>
+              <span class="terminal-title">aarav@workstation: ~/candidate-spec.json</span>
+              <span class="terminal-badge font-mono">v2.6.0</span>
+            </div>
+
+            <!-- Card Tabs -->
+            <div class="terminal-tabs" role="tablist">
+              <button class="terminal-tab-btn active" data-tab="tab-profile">Profile.json</button>
+              <button class="terminal-tab-btn" data-tab="tab-coursework">Coursework.h</button>
+              <button class="terminal-tab-btn" data-tab="tab-philosophy">Pillars.rs</button>
+            </div>
+
+            <!-- Tab 1: Profile JSON -->
+            <div class="terminal-body" id="tab-profile">
+<pre><code>{
+  <span class="syntax-key">"candidate"</span>: <span class="syntax-string">"Aarav V. Sharma"</span>,
+  <span class="syntax-key">"degree"</span>: <span class="syntax-string">"B.Tech in Computer Science &amp; Engg."</span>,
+  <span class="syntax-key">"expectedGraduation"</span>: <span class="syntax-string">"May 2027"</span>,
+  <span class="syntax-key">"academicRank"</span>: <span class="syntax-string">"Top 3% of CSE Cohort"</span>,
+  <span class="syntax-key">"cgpa"</span>: <span class="syntax-number">9.38</span>,
+  <span class="syntax-key">"primaryLanguages"</span>: [
+    <span class="syntax-string">"C++20"</span>, <span class="syntax-string">"Python"</span>, <span class="syntax-string">"TypeScript"</span>, <span class="syntax-string">"Go"</span>
+  ],
+  <span class="syntax-key">"coreFocus"</span>: [
+    <span class="syntax-string">"Distributed Consensus (Raft)"</span>,
+    <span class="syntax-string">"High-Throughput Ingestion (Kafka/Redis)"</span>,
+    <span class="syntax-string">"Scalable Full-Stack Architecture"</span>
+  ],
+  <span class="syntax-key">"activelySeeking"</span>: <span class="syntax-boolean">true</span>
+}</code></pre>
+            </div>
+
+            <!-- Tab 2: Coursework Header -->
+            <div class="terminal-body" id="tab-coursework" style="display: none;">
+<pre><code><span class="syntax-comment">// Core Academic Rigor — IIT/NIT Curriculum</span>
+<span class="syntax-key">#ifndef</span> COURSEWORK_H
+<span class="syntax-key">#define</span> COURSEWORK_H
+
+<span class="syntax-key">struct</span> <span class="syntax-string">Curriculum</span> {
+  <span class="syntax-key">const char*</span> algorithms = <span class="syntax-string">"Advanced DSA &amp; Complexity Analysis (Grade: S)"</span>;
+  <span class="syntax-key">const char*</span> os         = <span class="syntax-string">"Operating Systems &amp; POSIX Kernel (Grade: A+)"</span>;
+  <span class="syntax-key">const char*</span> dbms       = <span class="syntax-string">"Database Systems &amp; Query Optimization"</span>;
+  <span class="syntax-key">const char*</span> networks   = <span class="syntax-string">"Computer Networks &amp; Socket Architecture"</span>;
+  <span class="syntax-key">const char*</span> sysDesign  = <span class="syntax-string">"Distributed Systems &amp; Cloud Primitives"</span>;
+  <span class="syntax-key">const char*</span> compilers  = <span class="syntax-string">"Compiler Construction &amp; Automata Theory"</span>;
+};
+
+<span class="syntax-key">#endif</span></code></pre>
+            </div>
+
+            <!-- Tab 3: Pillars -->
+            <div class="terminal-body" id="tab-philosophy" style="display: none;">
+<pre><code><span class="syntax-comment">// Engineering Philosophy</span>
+<span class="syntax-key">pub enum</span> <span class="syntax-string">Pillar</span> {
+  <span class="syntax-string">FirstPrinciples</span> {
+    focus: <span class="syntax-string">"Memory hierarchies, I/O buffers &amp; cache locality"</span>
+  },
+  <span class="syntax-string">DeterministicReliability</span> {
+    approach: <span class="syntax-string">"Treat network partitions as standard runtime states"</span>
+  },
+  <span class="syntax-string">AcademicCraftsmanship</span> {
+    standard: <span class="syntax-string">"Peer-reviewed theory verified with clean production code"</span>
+  }
+}</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         About Me & Engineering Philosophy
+         ==================================================================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">CURRICULUM &amp; ETHOS</span>
+          <h2 class="section-title">Academic Background &amp; Engineering Philosophy</h2>
+          <p class="section-subtitle">
+            Synthesizing computer science theory, hardware awareness, and pragmatic cloud-native software craft.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Portrait & Quick Specs Card -->
+          <div class="about-portrait-card">
+            <img src="assets/crest.svg" alt="Academic Monogram Crest" class="about-crest-badge">
+            <img src="assets/avatar.svg" alt="Aarav V. Sharma Portrait" class="about-portrait-img">
+            <h3 class="about-portrait-name">Aarav V. Sharma</h3>
+            <p class="about-portrait-title">Candidate for B.Tech in CSE</p>
+
+            <div class="about-quick-specs">
+              <div class="spec-row">
+                <span class="spec-key">Degree:</span>
+                <span class="spec-value">B.Tech (CSE)</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-key">Cohort:</span>
+                <span class="spec-value">Class of 2026/27</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-key">Academic CGPA:</span>
+                <span class="spec-value" style="color: var(--accent-emerald);">9.38 / 10.0</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-key">Department Rank:</span>
+                <span class="spec-value">Top 3%</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-key">Location:</span>
+                <span class="spec-value">India (Open to Relocate)</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-key">Primary Focus:</span>
+                <span class="spec-value">Distributed Systems &amp; SDE</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Academic Narrative & Pillars -->
+          <div class="about-narrative">
+            <blockquote class="academic-quote">
+              "True systems engineering begins when we look past high-level abstractions to master operating system primitives, cache behavior, and network reliability."
+            </blockquote>
+
+            <p>
+              I am an engineering undergraduate specializing in Computer Science. My academic journey has been driven by a fascination with how computers communicate at scale. Whether designing a lock-free consensus state machine in C++ or developing high-frequency telemetry dashboards in Next.js and Go, I treat every system with algorithmic discipline and verifiable benchmarking.
+            </p>
+
+            <p>
+              Beyond the classroom, I lead the ACM Student Chapter, organizing workshops for over 120+ undergraduates, and conduct directed research on NUMA cache architectures. I believe the best engineers are relentless learners who bridge the gap between academic research papers and scalable production software.
+            </p>
+
+            <!-- 3 Engineering Pillars -->
+            <div class="philosophy-grid">
+              <div class="pillar-card">
+                <div class="pillar-number">I</div>
+                <h4 class="pillar-title">First-Principles Thinking</h4>
+                <p class="pillar-desc">
+                  Understanding CPU cache hierarchies, memory alignment, and network sockets before reaching for high-level frameworks.
+                </p>
+              </div>
+
+              <div class="pillar-card">
+                <div class="pillar-number">II</div>
+                <h4 class="pillar-title">Deterministic Reliability</h4>
+                <p class="pillar-desc">
+                  Designing for catastrophic node failure as an ordinary event through idempotent APIs, consensus, and comprehensive telemetry.
+                </p>
+              </div>
+
+              <div class="pillar-card">
+                <div class="pillar-number">III</div>
+                <h4 class="pillar-title">Scholastic Craftsmanship</h4>
+                <p class="pillar-desc">
+                  Pairing algorithmic time/space bounds with clean, readable, self-documenting code and automated test coverage.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Education & Academic Rigor Section
+         ==================================================================== -->
+    <section class="section" id="education" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">ACADEMIC FOUNDATIONS</span>
+          <h2 class="section-title">Education &amp; Coursework</h2>
+          <p class="section-subtitle">
+            A rigorous engineering curriculum rooted in mathematics, theoretical computer science, and systems development.
+          </p>
+        </div>
+
+        <div class="education-timeline" id="education-timeline-container">
+          <!-- Populated dynamically via JS or rendered default below -->
+          <div class="edu-item">
+            <div class="edu-item-marker"></div>
+            <div class="edu-card">
+              <div class="edu-card-top">
+                <div>
+                  <h3 class="edu-degree">Bachelor of Technology (B.Tech) in Computer Science &amp; Engineering</h3>
+                  <div class="edu-institution">Premier National Institute of Technology / IIT System</div>
+                  <div class="edu-distinction">Dean's Academic Merit List — 5 Consecutive Semesters (Top 3% of Department)</div>
+                </div>
+                <div class="edu-badge-group">
+                  <span class="edu-duration">2023 — 2027 (Expected May 2027)</span>
+                  <span class="edu-grade">CGPA: 9.38 / 10.0</span>
+                </div>
+              </div>
+
+              <div class="edu-coursework-title">Key Core Engineering Coursework:</div>
+              <div class="coursework-chips">
+                <span class="course-chip">Data Structures &amp; Algorithms</span>
+                <span class="course-chip">Operating Systems &amp; Kernel Primitives</span>
+                <span class="course-chip">Database Management Systems (DBMS)</span>
+                <span class="course-chip">Computer Networks &amp; Socket Programming</span>
+                <span class="course-chip">Distributed Systems &amp; Cloud Infrastructure</span>
+                <span class="course-chip">Compiler Design &amp; Automata Theory</span>
+                <span class="course-chip">Object-Oriented System Design (HLD/LLD)</span>
+                <span class="course-chip">Discrete Mathematics &amp; Probability</span>
+              </div>
+
+              <ul class="edu-highlights">
+                <li>Authored undergraduate thesis research on optimizing Raft leader election times under high network variance.</li>
+                <li>Served as Teaching Assistant for CS101: Introduction to Algorithmic Problem Solving in C++.</li>
+                <li>Elected President of the ACM Student Chapter; directed nationwide hackathon with 1,200+ participants.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="edu-item">
+            <div class="edu-item-marker"></div>
+            <div class="edu-card">
+              <div class="edu-card-top">
+                <div>
+                  <h3 class="edu-degree">Senior Secondary School Examination (CBSE Class XII)</h3>
+                  <div class="edu-institution">Delhi Public School, R.K. Puram</div>
+                  <div class="edu-distinction">Merit Certificate in Mathematics &amp; Computer Science</div>
+                </div>
+                <div class="edu-badge-group">
+                  <span class="edu-duration">2021 — 2023</span>
+                  <span class="edu-grade">Score: 97.4%</span>
+                </div>
+              </div>
+
+              <div class="edu-coursework-title">Specialization:</div>
+              <div class="coursework-chips">
+                <span class="course-chip">Advanced Calculus &amp; Linear Algebra</span>
+                <span class="course-chip">Classical Mechanics &amp; Electromagnetism</span>
+                <span class="course-chip">Python Programming &amp; SQL</span>
+              </div>
+
+              <ul class="edu-highlights">
+                <li>Achieved School Rank 1 in National Cyber Olympiad (NCO) and Regional Mathematics Olympiad Qualifier.</li>
+                <li>President of High School Computer Club; established school's first algorithmic competitive coding circle.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Technical Skills Matrix
+         ==================================================================== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">ENGINEERING TOOLKIT</span>
+          <h2 class="section-title">Technical Expertise &amp; Competencies</h2>
+          <p class="section-subtitle">
+            Languages, frameworks, systems infrastructure, and computer science core principles.
+          </p>
+        </div>
+
+        <!-- Skills Filter Tabs -->
+        <div class="skills-filter-tabs" id="skills-filter-tabs">
+          <button class="filter-tab-btn active" data-filter="all">All Disciplines</button>
+          <button class="filter-tab-btn" data-filter="languages">Programming Languages</button>
+          <button class="filter-tab-btn" data-filter="systems">Systems &amp; Cloud</button>
+          <button class="filter-tab-btn" data-filter="fundamentals">CS Fundamentals</button>
+          <button class="filter-tab-btn" data-filter="tools">DevOps &amp; Tools</button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid-container">
+          <!-- Category 1: Languages -->
+          <div class="skill-category-card" data-category="languages">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon font-mono">&lt;/&gt;</div>
+              <h3 class="skill-cat-title">Programming Languages</h3>
+            </div>
+            <div class="skill-item-list">
+              <div class="skill-item">
+                <div class="skill-item-header">
+                  <span class="skill-item-name">C++ (17/20)</span>
+                  <span class="skill-item-level">Advanced</span>
+                </div>
+                <div class="skill-item-detail">STL, Memory Pointers, Concurrency, gRPC</div>
+                <div class="skill-progress-track"><div class="skill-progress-bar" style="width: 95%;"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-item-header">
+                  <span class="skill-item-name">Python</span>
+                  <span class="skill-item-level">Advanced</span>
+                </div>
+                <div class="skill-item-detail">FastAPI, AsyncIO, PyTorch, NumPy</div>
+                <div class="skill-progress-track"><div class="skill-progress-bar" style="width: 92%;"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-item-header">
+                  <span class="skill-item-name">TypeScript / JS</span>
+                  <span class="skill-item-level">Advanced</span>
+                </div>
+                <div class="skill-item-detail">Next.js, Node.js, WebSockets, React</div>
+                <div class="skill-progress-track"><div class="skill-progress-bar" style="width: 90%;"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-item-header">
+                  <span class="skill-item-name">Go (Golang)</span>
+                  <span class="skill-item-level">Proficient</span>
+                </div>
+                <div class="skill-item-detail">Goroutines, Channels, Microservices</div>
+                <div class="skill-progress-track"><div class="skill-progress-bar" style="width: 82%;"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-item-header">
+                  <span class="skill-item-name">SQL</span>
+                  <span class="skill-item-level">Advanced</span>
+                </div>
+                <div class="skill-item-detail">PostgreSQL, Index Tuning, ACID, Query Plans</div>
+                <div class="skill-progress-track"><div class="skill-progress-bar" style="width: 88%;"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 2: Systems & Cloud -->
+          <div class="skill-category-card" data-category="systems">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon font-mono">☁</div>
+              <h3 class="skill-cat-title">Systems &amp; Cloud</h3>
+            </div>
+            <div class="skill-item-list">
+              <div class="skill-item">
+                <div class="skill-item-header">
+                  <span class="skill-item-name">Docker &amp; Containers</span>
+                  <span class="skill-item-level">Advanced</span>
+                </div>
+                <div class="skill-item-detail">Multi-stage builds, Container isolation, Compose</div>
+                <div class="skill-progress-track"><div class="skill-progress-bar" style="width: 90%;"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-item-header">
+                  <span class="skill-item-name">Redis</span>
+                  <span class="skill-item-level">Advanced</span>
+                </div>
+                <div class="skill-item-detail">Pub/Sub, Caching patterns, Rate-limiting</div>
+                <div class="skill-progress-track"><div class="skill-progress-bar" style="width: 88%;"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-item-header">
+                  <span class="skill-item-name">Apache Kafka</span>
+                  <span class="skill-item-level">Proficient</span>
+                </div>
+                <div class="skill-item-detail">Event streaming, Consumer groups, Partitions</div>
+                <div class="skill-progress-track"><div class="skill-progress-bar" style="width: 80%;"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-item-header">
+                  <span class="skill-item-name">Amazon Web Services</span>
+                  <span class="skill-item-level">Proficient (AWS-CCP)</span>
+                </div>
+                <div class="skill-item-detail">EC2, S3, RDS, Lambda, CloudWatch</div>
+                <div class="skill-progress-track"><div class="skill-progress-bar" style="width: 85%;"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 3: CS Fundamentals -->
+          <div class="skill-category-card" data-category="fundamentals">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon font-mono">λ</div>
+              <h3 class="skill-cat-title">CS Fundamentals</h3>
+            </div>
+            <div class="skill-item-list">
+              <div class="skill-item">
+                <div class="skill-item-header">
+                  <span class="skill-item-name">Data Structures &amp; Algorithms</span>
+                  <span class="skill-item-level">Advanced</span>
+                </div>
+                <div class="skill-item-detail">Graphs, DP, Trees, Segment Trees, Trie, 650+ Solved</div>
+                <div class="skill-progress-track"><div class="skill-progress-bar" style="width: 96%;"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-item-header">
+                  <span class="skill-item-name">System Design (HLD &amp; LLD)</span>
+                  <span class="skill-item-level">Proficient</span>
+                </div>
+                <div class="skill-item-detail">CAP Theorem, Microservices, Sharding, SOLID</div>
+                <div class="skill-progress-track"><div class="skill-progress-bar" style="width: 86%;"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-item-header">
+                  <span class="skill-item-name">POSIX Operating Systems</span>
+                  <span class="skill-item-level">Advanced</span>
+                </div>
+                <div class="skill-item-detail">Process Scheduling, IPC, Memory Paging, Mutexes</div>
+                <div class="skill-progress-track"><div class="skill-progress-bar" style="width: 90%;"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-item-header">
+                  <span class="skill-item-name">Computer Networking</span>
+                  <span class="skill-item-level">Proficient</span>
+                </div>
+                <div class="skill-item-detail">TCP/IP Handshake, HTTP/3, QUIC, DNS, Sockets</div>
+                <div class="skill-progress-track"><div class="skill-progress-bar" style="width: 88%;"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 4: DevOps & Tools -->
+          <div class="skill-category-card" data-category="tools">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon font-mono">⚡</div>
+              <h3 class="skill-cat-title">Developer Tooling</h3>
+            </div>
+            <div class="skill-item-list">
+              <div class="skill-item">
+                <div class="skill-item-header">
+                  <span class="skill-item-name">Git &amp; GitHub Actions</span>
+                  <span class="skill-item-level">Advanced</span>
+                </div>
+                <div class="skill-item-detail">Rebase, Cherry-pick, CI/CD automated workflows</div>
+                <div class="skill-progress-track"><div class="skill-progress-bar" style="width: 92%;"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-item-header">
+                  <span class="skill-item-name">Linux / GNU Coreutils</span>
+                  <span class="skill-item-level">Advanced</span>
+                </div>
+                <div class="skill-item-detail">Bash scripting, Systemd, Sed/Awk, Perf, GDB</div>
+                <div class="skill-progress-track"><div class="skill-progress-bar" style="width: 90%;"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-item-header">
+                  <span class="skill-item-name">Testing &amp; Profiling</span>
+                  <span class="skill-item-level">Proficient</span>
+                </div>
+                <div class="skill-item-detail">GoogleTest, Valgrind, Postman, Jest</div>
+                <div class="skill-progress-track"><div class="skill-progress-bar" style="width: 84%;"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Featured Engineering Projects
+         ==================================================================== -->
+    <section class="section" id="projects" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">SELECTED PORTFOLIO</span>
+          <h2 class="section-title">Featured Engineering Builds</h2>
+          <p class="section-subtitle">
+            Rigorous projects built from scratch to solve real performance, distributed synchronization, and architectural problems.
+          </p>
+        </div>
+
+        <!-- Project Filter Buttons -->
+        <div class="skills-filter-tabs" id="project-filter-tabs">
+          <button class="filter-tab-btn active" data-filter="all">All Projects</button>
+          <button class="filter-tab-btn" data-filter="Systems & Cloud">Systems &amp; Cloud</button>
+          <button class="filter-tab-btn" data-filter="Full-Stack">Full-Stack</button>
+          <button class="filter-tab-btn" data-filter="AI & Systems">AI &amp; Systems</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid-container">
+          <!-- Project 1: Distributed Raft KV Store -->
+          <div class="project-card" data-category="Systems & Cloud">
+            <div class="project-media-wrapper">
+              <img src="assets/project-distributed.svg" alt="Distributed Raft KV Store Diagram" class="project-media-img">
+              <span class="project-featured-badge">FEATURED BUILD</span>
+              <span class="project-category-badge">Systems &amp; Cloud</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Distributed Key-Value Engine with Raft Consensus</h3>
+              <div class="project-metrics-banner">
+                <span>⚡ Sub-2ms commit latency • 99.99% availability</span>
+              </div>
+              <p class="project-summary">
+                Architected and implemented a distributed, replicated key-value storage engine in modern C++20 utilizing the Raft consensus algorithm. Built to survive node crashes, network partitions, and split-brain scenarios with zero data loss.
+              </p>
+              <div class="project-tech-tags">
+                <span class="tech-tag">C++20</span>
+                <span class="tech-tag">gRPC</span>
+                <span class="tech-tag">Raft Protocol</span>
+                <span class="tech-tag">Protobuf</span>
+                <span class="tech-tag">Docker</span>
+                <span class="tech-tag">CMake</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-outline open-project-modal-btn" data-project-id="raft-kv-store">
+                  <span>Architecture Details</span>
+                  <span>⚙</span>
+                </button>
+                <div style="display: flex; gap: 1rem;">
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link" title="Source Code">
+                    <span>GitHub</span> ↗
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: MedPulse ICU Telemetry -->
+          <div class="project-card" data-category="Full-Stack">
+            <div class="project-media-wrapper">
+              <img src="assets/project-medpulse.svg" alt="MedPulse Telemetry Dashboard" class="project-media-img">
+              <span class="project-featured-badge">FEATURED BUILD</span>
+              <span class="project-category-badge">Full-Stack</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">MedPulse: Real-Time ICU Telemetry Pipeline</h3>
+              <div class="project-metrics-banner">
+                <span>⚡ 15,000+ msgs/sec • 12ms WebSocket broadcast</span>
+              </div>
+              <p class="project-summary">
+                An event-driven hospital telemetry platform streaming high-frequency biometric feeds (ECG waveforms, SpO2, arterial pressure) via distributed Apache Kafka partitions with automated anomaly detection.
+              </p>
+              <div class="project-tech-tags">
+                <span class="tech-tag">TypeScript</span>
+                <span class="tech-tag">Next.js</span>
+                <span class="tech-tag">Go (Golang)</span>
+                <span class="tech-tag">Apache Kafka</span>
+                <span class="tech-tag">PostgreSQL</span>
+                <span class="tech-tag">Redis</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-outline open-project-modal-btn" data-project-id="medpulse-telemetry">
+                  <span>Architecture Details</span>
+                  <span>⚙</span>
+                </button>
+                <div style="display: flex; gap: 1rem;">
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link" title="Source Code">
+                    <span>GitHub</span> ↗
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3: AlgoVisual Engine -->
+          <div class="project-card" data-category="Full-Stack">
+            <div class="project-media-wrapper">
+              <img src="assets/project-algovisual.svg" alt="AlgoVisual Engine Diagram" class="project-media-img">
+              <span class="project-category-badge">Full-Stack</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">AlgoVisual: Interactive Graph &amp; Sorting Engine</h3>
+              <div class="project-metrics-banner">
+                <span>⚡ 40,000+ Student Visits • 60 FPS Web Workers</span>
+              </div>
+              <p class="project-summary">
+                A pedagogical browser platform visualizing complex graph traversals (Dijkstra, A*, Tarjan's SCC, Bellman-Ford) and sorting algorithms step-by-step with real-time state step-through, breakpoints, and code traces.
+              </p>
+              <div class="project-tech-tags">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">TypeScript</span>
+                <span class="tech-tag">HTML5 Canvas</span>
+                <span class="tech-tag">Web Workers</span>
+                <span class="tech-tag">WebAssembly</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-outline open-project-modal-btn" data-project-id="algovisual-engine">
+                  <span>Architecture Details</span>
+                  <span>⚙</span>
+                </button>
+                <div style="display: flex; gap: 1rem;">
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link" title="Source Code">
+                    <span>GitHub</span> ↗
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4: NeuralQuery Hybrid RAG -->
+          <div class="project-card" data-category="AI & Systems">
+            <div class="project-media-wrapper">
+              <img src="assets/project-neuralquery.svg" alt="NeuralQuery RAG Flow Diagram" class="project-media-img">
+              <span class="project-category-badge">AI &amp; Systems</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">NeuralQuery: Hybrid Dense-Sparse Document RAG</h3>
+              <div class="project-metrics-banner">
+                <span>⚡ 0.94 MRR Accuracy • 3x Latency Improvement</span>
+              </div>
+              <p class="project-summary">
+                Engineered a hybrid retrieval system coupling dense semantic embeddings with sparse BM25 lexical ranking for technical RFC documents, providing verifiable citations and low-hallucination answers.
+              </p>
+              <div class="project-tech-tags">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">FastAPI</span>
+                <span class="tech-tag">FAISS</span>
+                <span class="tech-tag">LangChain</span>
+                <span class="tech-tag">PyTorch</span>
+                <span class="tech-tag">Docker</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-outline open-project-modal-btn" data-project-id="neural-query-rag">
+                  <span>Architecture Details</span>
+                  <span>⚙</span>
+                </button>
+                <div style="display: flex; gap: 1rem;">
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link" title="Source Code">
+                    <span>GitHub</span> ↗
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Work Experience & Research Internships
+         ==================================================================== -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">PROFESSIONAL TRAJECTORY</span>
+          <h2 class="section-title">Experience &amp; Research Labs</h2>
+          <p class="section-subtitle">
+            Hands-on software engineering internships, systems lab research, and undergraduate technical leadership.
+          </p>
+        </div>
+
+        <div class="experience-list">
+          <!-- Experience Item 1 -->
+          <div class="experience-card">
+            <div class="exp-header">
+              <div>
+                <h3 class="exp-role">Software Engineering Intern (Distributed Platforms)</h3>
+                <div class="exp-org">CloudScale Technologies Pvt. Ltd.</div>
+              </div>
+              <div class="exp-meta">
+                <span class="exp-period">May 2025 — July 2025 (Summer)</span>
+                <span class="exp-location">Bengaluru, India (Hybrid)</span>
+              </div>
+            </div>
+
+            <ul class="exp-points">
+              <li>Spearheaded the redesign of internal microservice rate-limiters using Redis token-bucket algorithms, decreasing p99 latency by 34% across 12M daily API transactions.</li>
+              <li>Constructed automated CI/CD pipelines in GitHub Actions and wrote comprehensive integration tests boosting codebase coverage from 68% to 91%.</li>
+              <li>Authored technical RFC and engineering specifications for telemetry migration from monolithic log files to OpenTelemetry and distributed Jaeger tracing.</li>
+            </ul>
+
+            <div class="exp-tech-stack">
+              <span class="exp-tech-label">Technologies:</span>
+              <span class="tech-tag">Go</span>
+              <span class="tech-tag">Redis</span>
+              <span class="tech-tag">Docker</span>
+              <span class="tech-tag">OpenTelemetry</span>
+              <span class="tech-tag">PostgreSQL</span>
+              <span class="tech-tag">GitHub Actions</span>
+            </div>
+          </div>
+
+          <!-- Experience Item 2 -->
+          <div class="experience-card">
+            <div class="exp-header">
+              <div>
+                <h3 class="exp-role">Undergraduate Research Assistant</h3>
+                <div class="exp-org">High Performance Computing &amp; Systems Lab</div>
+              </div>
+              <div class="exp-meta">
+                <span class="exp-period">Aug 2024 — Present</span>
+                <span class="exp-location">University Campus</span>
+              </div>
+            </div>
+
+            <ul class="exp-points">
+              <li>Investigating cache coherence protocols and memory bandwidth contention on multi-core NUMA architectures under faculty mentorship.</li>
+              <li>Authored benchmarking harness in C++ comparing synchronization primitives (Spinlocks, Futexes, and Read-Copy-Update).</li>
+              <li>Co-authoring a technical workshop paper targeting an IEEE/ACM undergraduate research symposium.</li>
+            </ul>
+
+            <div class="exp-tech-stack">
+              <span class="exp-tech-label">Technologies:</span>
+              <span class="tech-tag">C++20</span>
+              <span class="exp-tech-label">POSIX Threads</span>
+              <span class="tech-tag">Linux Perf</span>
+              <span class="tech-tag">Valgrind</span>
+              <span class="tech-tag">Numactl</span>
+            </div>
+          </div>
+
+          <!-- Experience Item 3 -->
+          <div class="experience-card">
+            <div class="exp-header">
+              <div>
+                <h3 class="exp-role">President &amp; Technical Head</h3>
+                <div class="exp-org">ACM Student Chapter &amp; Developer Society</div>
+              </div>
+              <div class="exp-meta">
+                <span class="exp-period">June 2024 — Present</span>
+                <span class="exp-location">Academic Campus</span>
+              </div>
+            </div>
+
+            <ul class="exp-points">
+              <li>Directing a core executive committee of 28 engineering student developers organizing annual flagship hackathons with 1,200+ nationwide participants.</li>
+              <li>Curated and delivered 14 hands-on workshops on Git workflows, Data Structures, Linux shell mastery, and Docker fundamentals to 120+ first-year engineers.</li>
+            </ul>
+
+            <div class="exp-tech-stack">
+              <span class="exp-tech-label">Domain:</span>
+              <span class="tech-tag">Leadership</span>
+              <span class="tech-tag">Curriculum Design</span>
+              <span class="tech-tag">Mentorship</span>
+              <span class="tech-tag">Public Speaking</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Honors, Competitions & Certifications
+         ==================================================================== -->
+    <section class="section" id="achievements" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">DISTINCTIONS &amp; RECOGNITION</span>
+          <h2 class="section-title">Honors, Ratings &amp; Certifications</h2>
+          <p class="section-subtitle">
+            Demonstrated competitive excellence in national hackathons, algorithmic coding platforms, and industry cloud standards.
+          </p>
+        </div>
+
+        <div class="achievements-grid">
+          <div class="achievement-card">
+            <span class="achievement-badge-year">2024 • 1ST PLACE WINNER</span>
+            <h3 class="achievement-title">Smart India Hackathon (SIH)</h3>
+            <span class="achievement-org">Ministry of Education &amp; Innovation Cell</span>
+            <p class="achievement-desc">
+              Built an autonomous offline-first emergency relief logistics coordinator across 36 hours of non-stop development, awarded 1st Prize nationally.
+            </p>
+          </div>
+
+          <div class="achievement-card">
+            <span class="achievement-badge-year">2024 — PRESENT • TOP 2.5%</span>
+            <h3 class="achievement-title">Knight on LeetCode</h3>
+            <span class="achievement-org">Peak Rating: 2,054 • 650+ Problems</span>
+            <p class="achievement-desc">
+              Demonstrated mastery across advanced graph algorithms, dynamic programming, segment trees, and system design patterns.
+            </p>
+          </div>
+
+          <div class="achievement-card">
+            <span class="achievement-badge-year">2023, 2024, 2025 • ACADEMIC MERIT</span>
+            <h3 class="achievement-title">Dean's List of Honor</h3>
+            <span class="achievement-org">Institute Academic Council</span>
+            <p class="achievement-desc">
+              Awarded to the top 5 percentile students for sustained semester CGPA exceeding 9.20 across five consecutive academic terms.
+            </p>
+          </div>
+
+          <div class="achievement-card">
+            <span class="achievement-badge-year">2024 • INDUSTRY ACCREDITATION</span>
+            <h3 class="achievement-title">AWS Certified Cloud Practitioner</h3>
+            <span class="achievement-org">Amazon Web Services (AWS-CCP)</span>
+            <p class="achievement-desc">
+              Validation ID: AWS-CCP-78291823. Core architectural competencies in cloud infrastructure, security, IAM, and high-availability patterns.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Interactive UNIX Developer Terminal
+         ==================================================================== -->
+    <section class="section" id="terminal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">ENGINEER'S CONSOLE</span>
+          <h2 class="section-title">Interactive UNIX Terminal</h2>
+          <p class="section-subtitle">
+            Prefer CLI over clicking? Query academic credentials, projects, and contact channels in an emulated shell.
+          </p>
+        </div>
+
+        <div class="terminal-interactive-wrapper">
+          <div class="terminal-interactive">
+            <div class="terminal-header">
+              <div class="terminal-dots">
+                <span class="terminal-dot red"></span>
+                <span class="terminal-dot yellow"></span>
+                <span class="terminal-dot green"></span>
+              </div>
+              <span class="terminal-title">guest@aarav-sharma-portfolio: ~/bin/sh</span>
+              <span class="terminal-badge font-mono">BASH v5.2</span>
+            </div>
+
+            <!-- Terminal Output Area -->
+            <div class="interactive-screen" id="terminal-screen">
+              <div class="terminal-output">
+<span class="prompt-prefix">aarav-terminal (v2.6.0)</span> — Classical Scholastic Architecture
+Type <span class="syntax-number">'help'</span> to see available commands or click the shortcuts below.
+              </div>
+              <div id="terminal-history"></div>
+
+              <!-- Active Command Line Prompt -->
+              <div class="terminal-prompt-line">
+                <span class="terminal-prompt-label">guest@portfolio:~$</span>
+                <input type="text" class="terminal-input" id="terminal-input" autocomplete="off" spellcheck="false" placeholder="type 'help' or 'about'..." aria-label="Terminal Command Input">
+              </div>
+            </div>
+
+            <!-- Quick Pill Buttons for Instant Clicks -->
+            <div class="terminal-quick-buttons">
+              <span style="font-size: 0.75rem; color: var(--text-muted); font-family: var(--font-mono); margin-right: 0.5rem; align-self: center;">Quick commands:</span>
+              <button class="quick-cmd-pill" data-cmd="help">help</button>
+              <button class="quick-cmd-pill" data-cmd="about">about</button>
+              <button class="quick-cmd-pill" data-cmd="edu">edu</button>
+              <button class="quick-cmd-pill" data-cmd="skills">skills</button>
+              <button class="quick-cmd-pill" data-cmd="projects">projects</button>
+              <button class="quick-cmd-pill" data-cmd="stats">stats</button>
+              <button class="quick-cmd-pill" data-cmd="contact">contact</button>
+              <button class="quick-cmd-pill" data-cmd="sudo hire" style="color: var(--accent-gold); border-color: var(--border-gold);">sudo hire</button>
+              <button class="quick-cmd-pill" data-cmd="clear" style="color: var(--text-muted);">clear</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Contact Section (Stationery / Letter Aesthetic)
+         ==================================================================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">COMMUNICATIONS</span>
+          <h2 class="section-title">Initiate Dialogue</h2>
+          <p class="section-subtitle">
+            Open for Software Engineering Internships (Summer 2026), New Grad Roles (2027), and collaborative systems research.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info Card -->
+          <div class="contact-info-card">
+            <div class="contact-crest-header">
+              <img src="assets/crest.svg" alt="Monogram Crest" style="width: 48px; height: 48px;">
+              <div>
+                <h3 class="contact-info-title font-editorial">Aarav V. Sharma</h3>
+                <p class="font-mono" style="font-size: 0.8rem; color: var(--accent-gold);">B.Tech in Computer Science</p>
+              </div>
+            </div>
+
+            <p style="font-size: 0.95rem; margin-bottom: 1.5rem;">
+              Whether you represent an engineering team tackling hard scalability challenges, an academic research group, or simply wish to discuss distributed consensus protocols, I welcome your inquiry.
+            </p>
+
+            <div class="contact-channels">
+              <div class="channel-item">
+                <div class="channel-icon font-mono">✉</div>
+                <div>
+                  <div class="channel-label">University Email</div>
+                  <a href="mailto:aarav.sharma.cse@alumni.edu" class="channel-value">aarav.sharma.cse@alumni.edu</a>
+                </div>
+              </div>
+
+              <div class="channel-item">
+                <div class="channel-icon font-mono">📍</div>
+                <div>
+                  <div class="channel-label">Academic Campus &amp; Location</div>
+                  <div class="channel-value">Bengaluru / New Delhi, India (Open to Global Relocation)</div>
+                </div>
+              </div>
+
+              <div class="channel-item">
+                <div class="channel-icon font-mono">⚡</div>
+                <div>
+                  <div class="channel-label">Recruitment Status</div>
+                  <div class="channel-value" style="color: var(--accent-emerald);">Actively Interviewing for SDE 2026/2027</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Social Links Bar -->
+            <div class="social-links-bar">
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-btn" title="GitHub Profile">
+                <span>GH</span>
+              </a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-btn" title="LinkedIn Profile">
+                <span>IN</span>
+              </a>
+              <a href="https://leetcode.com" target="_blank" rel="noopener noreferrer" class="social-btn" title="LeetCode Competitive Profile">
+                <span>LC</span>
+              </a>
+              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-btn" title="Twitter / X">
+                <span>𝕏</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact Stationery Form -->
+          <div class="contact-form-container">
+            <form id="contact-form">
+              <div class="form-group">
+                <label for="contact-name" class="form-label">FULL NAME / SENDER</label>
+                <input type="text" id="contact-name" class="form-input" placeholder="e.g. Dr. Eleanor Vance or Jane Doe" required>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email" class="form-label">ORGANIZATION / RETURN EMAIL</label>
+                <input type="email" id="contact-email" class="form-input" placeholder="e.g. recruiter@techcorp.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject" class="form-label">SUBJECT OF INQUIRY</label>
+                <input type="text" id="contact-subject" class="form-input" placeholder="e.g. Summer SDE Internship Opportunity" required>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message" class="form-label">COMMUNICATION / MESSAGE</label>
+                <textarea id="contact-message" class="form-textarea" placeholder="Detail your project, role, or discussion topic..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                <span>DISPATCH MESSAGE</span>
+                <span>✉</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       Project Details Modal (Architecture Deep-Dive)
+       ====================================================================== -->
+  <div class="modal-overlay" id="project-modal" aria-hidden="true" role="dialog">
+    <div class="modal-container">
+      <button class="modal-close-btn" id="modal-close-btn" aria-label="Close modal">✕</button>
+      <div id="project-modal-content">
+        <!-- Injected via JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       Curriculum Vitae / Resume Modal
+       ====================================================================== -->
+  <div class="modal-overlay" id="resume-modal" aria-hidden="true" role="dialog">
+    <div class="modal-container" style="max-width: 850px;">
+      <button class="modal-close-btn" id="resume-modal-close-btn" aria-label="Close modal">✕</button>
+      
+      <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border-gold); padding-bottom: 1.5rem; margin-bottom: 1.5rem;">
+        <div>
+          <h2 class="font-editorial" style="font-size: 2rem;">Curriculum Vitae Preview</h2>
+          <p class="font-mono" style="font-size: 0.85rem; color: var(--accent-gold);">Aarav V. Sharma • B.Tech CSE (CGPA: 9.38/10.0)</p>
+        </div>
+        <button class="btn btn-primary" onclick="window.print();" style="padding: 0.6rem 1.2rem; font-size: 0.85rem;">
+          <span>PRINT / SAVE PDF</span>
+          <span>🖨</span>
+        </button>
+      </div>
+
+      <div style="font-size: 0.92rem; line-height: 1.7; display: flex; flex-direction: column; gap: 1.5rem;">
+        <!-- Resume Summary -->
+        <div>
+          <h3 class="font-display-crest" style="font-size: 1.1rem; color: var(--accent-gold); margin-bottom: 0.5rem; letter-spacing: 0.05em;">EXECUTIVE SUMMARY</h3>
+          <p>
+            Final-year Computer Science &amp; Engineering undergraduate with sustained academic distinction (CGPA 9.38/10.0, Top 3%). Strong foundations in Data Structures &amp; Algorithms, POSIX Operating Systems, Distributed Consensus protocols, and Full-Stack scalable web development. Proven track record in competitive programming (LeetCode Knight, 2054 rating) and national hackathon victories.
+          </p>
+        </div>
+
+        <!-- Resume Education -->
+        <div>
+          <h3 class="font-display-crest" style="font-size: 1.1rem; color: var(--accent-gold); margin-bottom: 0.5rem; letter-spacing: 0.05em;">ACADEMIC QUALIFICATIONS</h3>
+          <div style="margin-bottom: 0.8rem;">
+            <strong>Bachelor of Technology (B.Tech) in Computer Science &amp; Engineering</strong> — <em>2023–2027</em><br>
+            <span style="color: var(--text-muted);">National Institute of Technology / Premier Engineering University</span> — <strong>CGPA: 9.38 / 10.0 (Dean's Merit List)</strong>
+          </div>
+          <div>
+            <strong>CBSE Class XII (Physics, Chemistry, Mathematics, Computer Science)</strong> — <em>2023</em><br>
+            <span style="color: var(--text-muted);">Delhi Public School, R.K. Puram</span> — <strong>Score: 97.4% (Merit in Math &amp; CS)</strong>
+          </div>
+        </div>
+
+        <!-- Resume Experience -->
+        <div>
+          <h3 class="font-display-crest" style="font-size: 1.1rem; color: var(--accent-gold); margin-bottom: 0.5rem; letter-spacing: 0.05em;">ENGINEERING EXPERIENCE</h3>
+          <div style="margin-bottom: 0.8rem;">
+            <strong>Software Engineering Intern</strong> | CloudScale Technologies (Summer 2025)<br>
+            <span style="color: var(--text-secondary);">Redesigned microservices rate-limiter using Redis token-bucket; reduced p99 latency by 34% on 12M daily requests. Built CI/CD pipelines boosting code coverage to 91%.</span>
+          </div>
+          <div>
+            <strong>Undergraduate Research Assistant</strong> | HPC &amp; Distributed Systems Lab (2024–Present)<br>
+            <span style="color: var(--text-secondary);">Authored C++ benchmarking harness evaluating memory bandwidth contention on multi-core NUMA systems.</span>
+          </div>
+        </div>
+
+        <!-- Resume Skills -->
+        <div>
+          <h3 class="font-display-crest" style="font-size: 1.1rem; color: var(--accent-gold); margin-bottom: 0.5rem; letter-spacing: 0.05em;">CORE COMPETENCIES</h3>
+          <p>
+            <strong>Languages:</strong> C++20, Python, Go, Java, TypeScript, JavaScript, SQL, Bash.<br>
+            <strong>Systems &amp; Cloud:</strong> Docker, Kubernetes, AWS, Redis, Apache Kafka, PostgreSQL, Nginx.<br>
+            <strong>Theory:</strong> Advanced Algorithms, System Design, Operating Systems, Computer Networks.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- ======================================================================
+       Classical Footer
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="brand">
+          <img src="assets/crest.svg" alt="Monogram Crest" class="brand-crest">
+          <div class="brand-text">
+            <span class="brand-name">AARAV <span>SHARMA</span></span>
+            <span class="brand-sub">B.Tech Computer Science &amp; Engineering</span>
+          </div>
+        </div>
+
+        <div class="footer-motto">
+          "Scientia et Labore — Through Knowledge and Effort"
+        </div>
+
+        <button class="back-to-top-btn" id="back-to-top-btn" aria-label="Return to top" title="Return to top of page">
+          ↑
+        </button>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 Aarav V. Sharma. All engineering rights reserved.
+        </div>
+        <div class="font-mono" style="font-size: 0.78rem;">
+          Designed with Classic Oxford Navy &amp; Academic Ivory • Set in Cinzel, Cormorant, Plus Jakarta &amp; JetBrains Mono
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
