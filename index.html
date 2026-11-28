@@ -2,465 +2,516 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhai+2:wght@400..800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Doto:wght@100..900&display=swap" rel="stylesheet">
-    <link href="https://cdn.rawgit.com/michalsnik/aos/2.3.4/dist/aos.css" rel="stylesheet">
-    <link rel="icon" type="image/png" href="logo.png">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <meta name="description"
+    content="Portfolio of Shivam Prajapati, B.Tech Computer Science & Engineering student at Sharda University Agra — Android (Kotlin), Java, Python, and Web Developer." />
+
+  <!-- Google Font: Baloo Bhai 2 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhai+2:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
 </head>
 
 <body>
-        <!--Navigation-->
-    <section>
-        <div class="nav">
-            <div class="logo" data-aos="fade-right" data-aos-easing="ease-in-out" data-aos-duration="1000">
-                <h1>Portfolio</h1>
-                <h3>(Beta)</h3>
+  <!-- Fixed Minimal Navigation -->
+  <header class="site-header" id="site-header">
+    <nav class="nav-container" aria-label="Primary Navigation">
+      <a href="#intro" class="brand-logo" aria-label="Home">
+        <span class="brand-serif">S</span>hivam<span class="brand-dot">.</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false"
+        aria-controls="nav-links">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="https://github.com/ShivamPrajapati-7" target="_blank" rel="noopener noreferrer"
+            class="nav-link">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/prajapatishivam07/" target="_blank" rel="noopener noreferrer"
+            class="nav-link">LinkedIn</a></li>
+        <li><a href="https://1drv.ms/b/c/06a5d13854c0d26c/IQByTWa-ZeIfS48166P0VfZKAcPEqFKuuFQtYDLXaAeKmOA?e=PramWe"
+            target="_blank" rel="noopener noreferrer" class="nav-link nav-cta">Resume</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- SECTION 1: INTRODUCTION -->
+    <section id="intro" class="full-section intro-section">
+      <div class="container intro-grid">
+        <div class="intro-content">
+          <p class="eyebrow">B.Tech Computer Science &amp; Engineering · 3rd Year</p>
+          <h1 class="hero-title">
+            Hi, I’m <span class="serif-accent">Shivam Prajapati</span>.<br />
+            Android, Web &amp; Software Developer.
+          </h1>
+          <p class="hero-subtitle">
+            I am a third-year B.Tech Computer Science student at Sharda University, Agra.
+            Currently learning and building Android applications using Kotlin, working on practical
+            software to sharpen problem-solving skills, and exploring Python data libraries
+            (NumPy, Pandas, Matplotlib, Seaborn).
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Explore Projects</a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          </div>
+
+          <div class="hero-highlights">
+            <div class="highlight-card">
+              <span class="highlight-value">B.Tech CSE</span>
+              <span class="highlight-label">Sharda University, Agra (2024–2028)</span>
             </div>
-            <!-- Hamburger -->
-            <div class="hamburger" id="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
+            <div class="highlight-card">
+              <span class="highlight-value">11+ Repos</span>
+              <span class="highlight-label">Android, Web &amp; AI Projects</span>
             </div>
-            <ul class="list" id="navList" data-aos="fade-left" data-aos-easing="ease-in-out" data-aos-duration="1000">
-                <li><a href="https://github.com/ShivamPrajapati-7" target="_blank" rel="noopener noreferrer">GitHub</a>
-                </li>
-                <li><a href="https://www.linkedin.com/in/prajapatishivam07/" target="_blank"
-                        rel="noopener noreferrer">Linked In</a></li>
-                <li><a href="https://1drv.ms/b/c/06a5d13854c0d26c/IQByTWa-ZeIfS48166P0VfZKAcPEqFKuuFQtYDLXaAeKmOA?e=PramWe"
-                        target="_blank" rel="noopener noreferrer">Resume</a></li>
-            </ul>
-        </div>
-    </section>
-
-    <!--Intro and photo-->
-    <section>
-        <div class="quot">
-            <div class="quot_content" data-aos="zoom-in" data-aos-once="false" data-aos-easing="ease-in-out"
-                data-aos-duration="1000">
-                <div class="image">
-                    <img src="Profile Photo/photo.jpeg" alt="Profile Photo">
-                </div>
-                <h1><span id="typing"></span></h1>
-                <p class="inro">Hii, I am third year B.tech Computer Science Student at Sharda University Agra, Currently I'm learning and building Android Applications using kotlin and also working on some practical applications to enhance my problem solving skill. And also I'm exploring and learning some Python libraries like Numpy, Pandas, Matplotlib, Seaborn</p>
+            <div class="highlight-card">
+              <span class="highlight-value">6+ Certs</span>
+              <span class="highlight-label">Internships &amp; Technical Awards</span>
             </div>
-
-        </div>
-
-    </section>
-
-
-    <!--About-->
-    <section>
-        <div class="about_container">
-
-            <h1>Education</h1>
-
-            <div class="card" data-aos="fade-up">
-                <div class="education-card">
-                    <h3>Bachelor of Technology (B.Tech) - Computer Science & Engineering</h3>
-                    <p class="college">Sharda University, Agra</p>
-                    <p>2024 - 2028</p>
-                    <p class="details">
-                        Currently pursuing B.Tech in Computer Science Engineering with a focus on
-                        Java, Android Development, Data Structures & Algorithms, Data Analyst.
-                    </p>
-
-                </div>
-
-                <div class="education-card" data-aos="zoom-out">
-                    <h3>Senior Secondary (Class XII)</h3>
-                    <p class="college">Don Bosco School, Jhansi</p>
-                    <p class="year">2024</p>
-                    <p class="details">
-                        Percentage: 74.6%
-                    </p>
-                </div>
-
-                <div class="education-card">
-                    <h3>Secondary (Class X)</h3>
-                    <p class="college">Don Bosco School, Jhansi</p>
-                    <p>2022</p>
-                    <p class="details">
-                        Percentage: 75.8% </p>
-
-                </div>
-            </div>
-
-            <div class="objectives">
-
-            </div>
-    </section>
-
-
-    <!--Skills-->
-    <section>
-
-
-        <div class="skill_cont">
-            <div class="skills">
-                <h1>Skills</h1>
-            </div>
-            <div class="skills-container">
-
-                <div class="skill">
-                    <img src="Skills/java.png" alt="">
-                    <span>Java</span>
-                </div>
-
-                 <div class="skill">
-                    <img src="Skills/Pyhton.png" alt="">
-                    <span>Python</span>
-                </div>
-
-                <div class="skill">
-                    <img src="Skills/C.png" alt="">
-                    <span>C</span>
-                </div>
-
-                <div class="skill">
-                    <img src="Skills/C++.png" alt="">
-                    <span>C++</span>
-                </div>
-
-                <div class="skill">
-                    <img src="Skills/kotlin.png" alt="">
-                    <span>Kotlin</span>
-                </div>
-
-                <div class="skill">
-                    <img src="Skills/html.png" alt="">
-                    <span>HTML</span>
-                </div>
-
-                <div class="skill">
-                    <img src="Skills/css3.png" alt="">
-                    <span>CSS</span>
-                </div>
-
-                <div class="skill">
-                    <img src="Skills/jss.png" alt="">
-                    <span>JavaScript</span>
-                </div>
-
-                <div class="skill">
-                    <i class="devicon-spring-plain colored"></i>
-                    <span>Spring Boot</span>
-                </div>
-
-                <div class="skill">
-                    <img src="Skills/My sql.png" alt="">
-                    <span>MySQL</span>
-                </div>
-
-                <div class="skill">
-                    <img src="Skills/Git.png" alt="">
-                    <span>Git</span>
-                </div>
-
-                <div class="skill">
-                    <img src="Skills/Git Hub.png" alt="">
-                    <span>GitHub</span>
-                </div>
-
-                <div class="skill">
-                    <img src="Skills/Android Studio.png" alt="">
-                    <span>Android Studio</span>
-                </div>
-
-            </div>
+          </div>
         </div>
 
+        <div class="intro-card-wrapper">
+          <div class="profile-card">
+            <div class="profile-avatar">
+              <img src="Profile Photo/photo.jpeg" alt="Shivam Prajapati" />
+            </div>
+            <div class="profile-details">
+              <h2 class="profile-name">Shivam Prajapati</h2>
+              <p class="profile-role"><span id="typed-role"></span></p>
+              <ul class="profile-meta">
+                <li><strong>University:</strong> Sharda University, Agra (2024–2028)</li>
+                <li><strong>Class XII (2024):</strong> Don Bosco School, Jhansi </li>
+                <li><strong>Class X (2022):</strong> Don Bosco School, Jhansi </li>
+                <li><strong>Focus:</strong> Kotlin, Java &amp; Python</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!--Project-->
-    <section>
-        <div class="project">
-            <h1>Project</h1>
-            <div class="project_container">
-                <div class="project-card">
-                    <h3>Transparenzy</h3>
-                    <p>
-                        An Android application that instantly sends the user's location
-                        to emergency contacts via SMS. The app can be triggered using a shake
-                        gesture and the volume button for quick emergency assistance.
-                    </p>
-
-                    <div class="tech">
-                        <span>Kotlin</span>
-                        <span>Android Studio</span>
-                        <span>GPS</span>
-                        <span>SMS API</span>
-                    </div>
-                    <a href="Projects/transparenzy.html" target="_blank">Project Details -></a>
-                </div>
-
-                <div class="project-card">
-                    <h3>Reboot Earth</h3>
-                    <p>
-                        Reboot Earth is an AI-powered Android app that classifies waste into Hazardous, Non-Recyclable, Organic, and Recyclable categories using a custom-trained EfficientNetB0 model with TensorFlow Lite.
-                        It supports camera and gallery image selection, confidence scores, and category-specific disposal guidance to promote proper waste segregation and environmental sustainability.
-                    </p>
-
-                    <div class="tech">
-                        <span>Kotlin</span>
-                        <span>Android Studio</span>
-                        <span>ML</span>
-                        <span>Camara</span>
-                    </div>
-                    <a href="Projects/Reboot_Earth.html" target="_blank">Project Details -></a>
-                </div>
-
-                <div class="project-card">
-                    <h3>To-Do-List</h3>
-                    <p>
-                        A task management application that allows users to create, update,
-                        complete, and delete daily tasks with a simple and intuitive interface.
-                    </p>
-
-                    <div class="tech">
-                        <span>Kotlin</span>
-                        <span>Android Studio</span>
-                        <span>RecyclerView</span>
-                    </div>
-                   <a href="Projects/To-Do-List.html" target="_blank">Project Details -></a>
-                </div>
-
-                <div class="project-card">
-                    <h3>Numora</h3>
-                    <p>
-                        A calculator application developed using Kotlin that performs basic
-                        arithmetic operations with a clean and user-friendly interface.
-                    </p>
-
-                    <div class="tech">
-                        <span>Kotlin</span>
-                        <span>Android Studio</span>
-                    </div>
-                    <a href="Projects/Numor.html" target="_blank">Project Details -></a>
-                </div>
-                <div class="project-card">
-                    <h3>Personal Portfolio Website</h3>
-
-                    <p>
-                        A responsive personal portfolio website showcasing my education,
-                        technical skills, projects, internships, certifications, and contact
-                        information. Designed with a mobile-first approach to provide a clean,
-                        modern, and user-friendly experience across all devices.
-                    </p>
-
-                    <div class="tech">
-                        <span>HTML5</span>
-                        <span>CSS3</span>
-                        <span>JavaScript</span>
-                        <span>Responsive</span>
-                    </div>
-
-                    <a href="Projects/personal_portfolio.html" target="_blank">Project Details -></a>
-                </div>
-
-                <div class="project-card">
-                    <h3>Brain Arena</h3>
-
-                    <p>
-                        Brain Arena is an Android math quiz game built with Kotlin. It features four arithmetic modes,
-                        random question generation, score tracking, lives system, and a clean, user-friendly interface
-                        to make learning mathematics fun.
-                    </p>
-
-                    <div class="tech">
-                        <span>Kotlin</span>
-                        <span>Android Studio</span>
-                    </div>
-
-                    <a href="Projects/brain_arena.html" target="_blank">Project Details -></a>
-                </div>
-
-                <div class="project-card">
-                    <h3>Hospital Appointment System</h3>
-                    <p>
-                        An Android application that replace the struggle at counter of hospital for doctor appointment.
-                    </p>
-
-                    <div class="tech">
-                        <span>Kotlin</span>
-                        <span>Android Studio</span>
-                    </div>
-
-                    <a href="Projects/hospital_appointment_system.html" target="_blank">Project Details -></a>
-                </div>
-            </div>
-
+    <!-- SECTION 2: SKILLS -->
+    <section id="skills" class="full-section skills-section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Technical Capabilities</p>
+          <h2 class="section-title">Core <span class="serif-accent">Skills</span> &amp; Tools</h2>
+          <p class="section-subtitle">
+            Languages, mobile frameworks, backend tools, and databases I use to build real-world applications.
+          </p>
         </div>
+
+        <div class="skills-icon-grid">
+          <div class="soft-card skill-tile">
+            <img src="Skills/java.png" alt="Java" />
+            <span>Java</span>
+          </div>
+          <div class="soft-card skill-tile">
+            <img src="Skills/kotlin.png" alt="Kotlin" />
+            <span>Kotlin</span>
+          </div>
+          <div class="soft-card skill-tile">
+            <img src="Skills/Pyhton.png" alt="Python" />
+            <span>Python</span>
+          </div>
+          <div class="soft-card skill-tile">
+            <img src="Skills/C.png" alt="C" />
+            <span>C</span>
+          </div>
+          <div class="soft-card skill-tile">
+            <img src="Skills/C++.png" alt="C++" />
+            <span>C++</span>
+          </div>
+          <div class="soft-card skill-tile">
+            <img src="Skills/html.png" alt="HTML5" />
+            <span>HTML5</span>
+          </div>
+          <div class="soft-card skill-tile">
+            <img src="Skills/css3.png" alt="CSS3" />
+            <span>CSS3</span>
+          </div>
+          <div class="soft-card skill-tile">
+            <img src="Skills/jss.png" alt="JavaScript" />
+            <span>JavaScript</span>
+          </div>
+          <div class="soft-card skill-tile">
+            <img src="Skills/Spring Boot.png" alt="Spring Boot" />
+            <span>Spring Boot</span>
+          </div>
+          <div class="soft-card skill-tile">
+            <img src="Skills/My sql.png" alt="MySQL" />
+            <span>MySQL</span>
+          </div>
+          <div class="soft-card skill-tile">
+            <img src="Skills/Android Studio.png" alt="Android Studio" />
+            <span>Android Studio</span>
+          </div>
+          <div class="soft-card skill-tile">
+            <img src="Skills/Git.png" alt="Git" />
+            <span>Git</span>
+          </div>
+          <div class="soft-card skill-tile">
+            <img src="Skills/Git Hub.png" alt="GitHub" />
+            <span>GitHub</span>
+          </div>
+        </div>
+
+        <div class="soft-card skills-extra">
+          <span class="skills-extra-label">Also Exploring &amp; Applying:</span>
+          <div class="tag-list">
+            <span class="tag">Data Structures &amp; Algorithms</span>
+            <span class="tag">Firebase &amp; Firestore</span>
+            <span class="tag">TensorFlow Lite</span>
+            <span class="tag">NumPy</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">Matplotlib</span>
+            <span class="tag">Seaborn</span>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!--Internships and certificates-->
-    <section id="certificates">
-        <div class="certificates">
-            <h1>Internships & Certificates</h1>
-
-            <div class="certificate-container">
-
-                <div class="certificate-card">
-
-                    <img src="certificates/c++.png" alt="C++ Certificate">
-
-                    <h3>C++ Programming</h3>
-
-                    <p>Issued by Udemy</p>
-
-                    <a href="certificates/c++.png" target="_blank">
-                        View Certificate
-                    </a>
-
-                </div>
-
-                <div class="certificate-card">
-
-                    <img src="certificates/web_internship.jpg" alt="Web Developement Internship Certificate">
-
-                    <h3>Web Developement Internship</h3>
-
-                    <p>Issued by Cognifyz Technologies</p>
-
-                    <a href="certificates/web_internship.jpg" target="_blank">
-                        View Certificate
-                    </a>
-
-                </div>
-
-                <div class="certificate-card">
-
-                    <img src="certificates/niit cyber certificate.png" alt="Niit Foundation Cuber security Certificate">
-
-                    <h3>Cyber Security AI prime Internship</h3>
-
-                    <p>Issued by NIIT Foundation</p>
-
-                    <a href="certificates/niit cyber certificate.png" target="_blank">
-                        View Certificate
-                    </a>
-
-                </div>
-
-
-                <div class="certificate-card">
-
-                    <img src="certificates/Cyber_Internship.jpg" alt="Cyber Security Certificate">
-
-                    <h3>Cyber Security Internship</h3>
-
-                    <p>Issued by Amroha Police</p>
-
-                    <a href="certificates/Cyber_Internship.jpg" target="_blank">
-                        View Certificate
-                    </a>
-
-                </div>
-
-                <div class="certificate-card">
-
-                    <img src="certificates/Flag_hunting.jpg" alt="Flag Hunting Certificate">
-
-                    <h3>Flag Hunter 2.1</h3>
-
-                    <p>Issued by Amroha Police & Securium X</p>
-
-                    <a href="certificates/Flag_hunting.jpg" target="_blank">
-                        View Certificate
-                    </a>
-
-                </div>
-
-                <div class="certificate-card">
-
-                    <img src="certificates/Web_Wizard.jpg" alt="Web Wizardry Week Quiz Certificate">
-
-                    <h3>Web Wizardry Week Quiz</h3>
-
-                    <p>Issued by Access Denied Club </p>
-
-                    <a href="certificates/Web_Wizard.jpg" target="_blank">
-                        View Certificate
-                    </a>
-
-                </div>
-
-            </div>
+    <!-- SECTION 3: PROJECTS -->
+    <section id="projects" class="full-section projects-section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Selected Work</p>
+          <h2 class="section-title">Featured <span class="serif-accent">Projects</span></h2>
+          <p class="section-subtitle">
+            Android, AI, and web applications built to solve practical everyday problems.
+          </p>
         </div>
 
+        <div class="projects-grid">
+          <article class="soft-card project-card">
+            <div class="project-top">
+              <span class="project-category">AI &amp; Android</span>
+              <span class="project-year">Kotlin · TFLite</span>
+            </div>
+            <h3 class="project-title">Reboot Earth</h3>
+            <p class="project-desc">
+              AI-powered Android app that classifies waste into Hazardous, Non-Recyclable, Organic, and Recyclable
+              categories using a custom-trained EfficientNetB0 model with TensorFlow Lite.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Kotlin</span>
+              <span class="tag">TensorFlow Lite</span>
+              <span class="tag">Android Studio</span>
+            </div>
+            <div class="project-links">
+              <a href="Projects/Reboot_Earth.html" target="_blank" class="text-link">Project Details &rarr;</a>
+              <a href="https://github.com/ShivamPrajapati-7/Reboot-Earth" target="_blank" rel="noopener noreferrer"
+                class="text-link">GitHub &rarr;</a>
+            </div>
+          </article>
 
+          <article class="soft-card project-card">
+            <div class="project-top">
+              <span class="project-category">Emergency Safety</span>
+              <span class="project-year">Kotlin · Sensors</span>
+            </div>
+            <h3 class="project-title">Transparenzy</h3>
+            <p class="project-desc">
+              Android SOS safety app that sends live GPS location to emergency contacts via SMS, triggered instantly
+              using a shake gesture and volume-up button.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Kotlin</span>
+              <span class="tag">GPS Location</span>
+              <span class="tag">SMS API</span>
+            </div>
+            <div class="project-links">
+              <a href="Projects/transparenzy.html" target="_blank" class="text-link">Project Details &rarr;</a>
+              <a href="https://github.com/ShivamPrajapati-7/Tranzparency" target="_blank" rel="noopener noreferrer"
+                class="text-link">GitHub &rarr;</a>
+            </div>
+          </article>
+
+          <article class="soft-card project-card">
+            <div class="project-top">
+              <span class="project-category">Healthcare App</span>
+              <span class="project-year">Kotlin · Firebase</span>
+            </div>
+            <h3 class="project-title">Hospital Appointment System</h3>
+            <p class="project-desc">
+              Android application built with Material Design 3 and Cloud Firestore connecting patients and doctors for
+              seamless slot selection and real-time appointment booking.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Kotlin</span>
+              <span class="tag">Firebase</span>
+              <span class="tag">Material 3</span>
+            </div>
+            <div class="project-links">
+              <a href="Projects/hospital_appointment_system.html" target="_blank" class="text-link">Project Details
+                &rarr;</a>
+              <a href="https://github.com/ShivamPrajapati-7/Hospital-Appointment-System" target="_blank"
+                rel="noopener noreferrer" class="text-link">GitHub &rarr;</a>
+            </div>
+          </article>
+
+          <article class="soft-card project-card">
+            <div class="project-top">
+              <span class="project-category">Android Quiz Game</span>
+              <span class="project-year">Kotlin · UI</span>
+            </div>
+            <h3 class="project-title">Brain Arena</h3>
+            <p class="project-desc">
+              Interactive Android math quiz game featuring four arithmetic modes, random question generation, score
+              tracking, and a lives system.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Kotlin</span>
+              <span class="tag">Android Studio</span>
+              <span class="tag">XML</span>
+            </div>
+            <div class="project-links">
+              <a href="Projects/brain_arena.html" target="_blank" class="text-link">Project Details &rarr;</a>
+              <a href="https://github.com/ShivamPrajapati-7/Brain-Arena" target="_blank" rel="noopener noreferrer"
+                class="text-link">GitHub &rarr;</a>
+            </div>
+          </article>
+
+          <article class="soft-card project-card">
+            <div class="project-top">
+              <span class="project-category">Productivity</span>
+              <span class="project-year">Kotlin · RecyclerView</span>
+            </div>
+            <h3 class="project-title">To-Do-List</h3>
+            <p class="project-desc">
+              Task management Android application enabling users to create, update, complete, and delete daily tasks
+              with a clean, distraction-free interface.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Kotlin</span>
+              <span class="tag">RecyclerView</span>
+              <span class="tag">Android Studio</span>
+            </div>
+            <div class="project-links">
+              <a href="Projects/To-Do-List.html" target="_blank" class="text-link">Project Details &rarr;</a>
+              <a href="https://github.com/ShivamPrajapati-7/To-Do-List" target="_blank" rel="noopener noreferrer"
+                class="text-link">GitHub &rarr;</a>
+            </div>
+          </article>
+
+          <article class="soft-card project-card">
+            <div class="project-top">
+              <span class="project-category">Utility App</span>
+              <span class="project-year">Kotlin · Android</span>
+            </div>
+            <h3 class="project-title">Numora</h3>
+            <p class="project-desc">
+              Lightweight Android calculator application developed with Kotlin for fast, accurate arithmetic operations
+              and responsive layouts across screen sizes.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Kotlin</span>
+              <span class="tag">Android Studio</span>
+              <span class="tag">UI Design</span>
+            </div>
+            <div class="project-links">
+              <a href="Projects/Numor.html" target="_blank" class="text-link">Project Details &rarr;</a>
+              <a href="https://github.com/ShivamPrajapati-7/Numora" target="_blank" rel="noopener noreferrer"
+                class="text-link">GitHub &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
     </section>
 
+    <!-- SECTION 4: INTERNSHIPS & CERTIFICATES -->
+    <section id="credentials" class="full-section credentials-section">
+      <div class="container">
+        <div class="section-header credentials-header">
+          <div>
+            <p class="eyebrow">Background &amp; Credentials</p>
+            <h2 class="section-title"><span class="serif-accent">Internships</span> &amp; Certificates</h2>
+          </div>
 
-    <!--Contact me-->
-
-    <div class="contact">
-        <h1>Contact Me</h1>
-        <div class="contact_containor">
-            <div class="email">
-                <h3>Email</h3>
-                <p>shivamprajapati2006@gmail.com</p>
-            </div>
-            <div class="contact_me">
-
-                <form id="contactForm">
-                    <input type="text" id="name" placeholder="Full Name">
-                    <input type="email" name="" id="email" placeholder="Email">
-                    <input type="text" id="subject" placeholder="Subject">
-                    <textarea name="" id="message" placeholder="Message"></textarea>
-                    <button type="submit" id="btn">Submit</button>
-
-                </form>
-            </div>
+          <div class="filter-tabs" role="tablist" aria-label="Filter internships and certificates">
+            <button class="tab-btn active" role="tab" aria-selected="true" data-filter="all">All</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-filter="experience">Internships</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-filter="certificate">Certificates</button>
+          </div>
         </div>
+
+        <div class="credentials-grid" id="credentials-grid">
+          <article class="soft-card credential-card" data-type="experience">
+            <a href="certificates/web_internship.jpg" target="_blank" class="credential-thumb">
+              <img src="certificates/web_internship.jpg" alt="Web Development Internship Certificate" loading="lazy" />
+            </a>
+            <div class="credential-meta">
+              <span class="badge badge-exp">Internship</span>
+              <a href="certificates/web_internship.jpg" target="_blank" class="text-link">View &rarr;</a>
+            </div>
+            <h3>Web Development Internship</h3>
+            <p class="credential-org">Cognifyz Technologies</p>
+          </article>
+
+          <article class="soft-card credential-card" data-type="experience">
+            <a href="certificates/niit cyber certificate.png" target="_blank" class="credential-thumb">
+              <img src="certificates/niit cyber certificate.png" alt="Cyber Security AI Prime Internship Certificate"
+                loading="lazy" />
+            </a>
+            <div class="credential-meta">
+              <span class="badge badge-exp">Internship</span>
+              <a href="certificates/niit cyber certificate.png" target="_blank" class="text-link">View &rarr;</a>
+            </div>
+            <h3>Cyber Security AI Prime Internship</h3>
+            <p class="credential-org">NIIT Foundation</p>
+          </article>
+
+          <article class="soft-card credential-card" data-type="experience">
+            <a href="certificates/Cyber_Internship.jpg" target="_blank" class="credential-thumb">
+              <img src="certificates/Cyber_Internship.jpg" alt="Cyber Security Internship Certificate" loading="lazy" />
+            </a>
+            <div class="credential-meta">
+              <span class="badge badge-exp">Internship</span>
+              <a href="certificates/Cyber_Internship.jpg" target="_blank" class="text-link">View &rarr;</a>
+            </div>
+            <h3>Cyber Security Internship</h3>
+            <p class="credential-org">Amroha Police</p>
+          </article>
+
+          <article class="soft-card credential-card" data-type="certificate">
+            <a href="certificates/Flag_hunting.jpg" target="_blank" class="credential-thumb">
+              <img src="certificates/Flag_hunting.jpg" alt="Flag Hunter 2.1 Certificate" loading="lazy" />
+            </a>
+            <div class="credential-meta">
+              <span class="badge badge-cert">Certificate</span>
+              <a href="certificates/Flag_hunting.jpg" target="_blank" class="text-link">View &rarr;</a>
+            </div>
+            <h3>Flag Hunter 2.1</h3>
+            <p class="credential-org">Amroha Police &amp; Securium X</p>
+          </article>
+
+          <article class="soft-card credential-card" data-type="certificate">
+            <a href="certificates/c++.png" target="_blank" class="credential-thumb">
+              <img src="certificates/c++.png" alt="C++ Programming Certificate" loading="lazy" />
+            </a>
+            <div class="credential-meta">
+              <span class="badge badge-cert">Certificate</span>
+              <a href="certificates/c++.png" target="_blank" class="text-link">View &rarr;</a>
+            </div>
+            <h3>C++ Programming</h3>
+            <p class="credential-org">Udemy</p>
+          </article>
+
+          <article class="soft-card credential-card" data-type="certificate">
+            <a href="certificates/Web_Wizard.jpg" target="_blank" class="credential-thumb">
+              <img src="certificates/Web_Wizard.jpg" alt="Web Wizardry Week Quiz Certificate" loading="lazy" />
+            </a>
+            <div class="credential-meta">
+              <span class="badge badge-cert">Certificate</span>
+              <a href="certificates/Web_Wizard.jpg" target="_blank" class="text-link">View &rarr;</a>
+            </div>
+            <h3>Web Wizardry Week Quiz</h3>
+            <p class="credential-org">Access Denied Club</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: CONTACT ME -->
+    <section id="contact" class="full-section contact-section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Let’s Connect</p>
+          <h2 class="section-title">Contact <span class="serif-accent">Me</span></h2>
+          <p class="section-subtitle">
+            Open to Android, Java, and Web Development internships, collaborative projects, and technical discussions.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="soft-card contact-info-card">
+            <h3>Direct Channels</h3>
+            <p class="card-desc">
+              Feel free to reach out via email or connect on GitHub and LinkedIn. I typically respond within 24 hours.
+            </p>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <span class="contact-label">Email</span>
+                <a href="mailto:shivamprajapati2006@gmail.com" class="contact-value">shivamprajapati2006@gmail.com</a>
+              </div>
+              <div class="contact-item">
+                <span class="contact-label">University</span>
+                <span class="contact-value">Sharda University, Agra</span>
+              </div>
+              <div class="contact-item">
+                <span class="contact-label">Hometown</span>
+                <span class="contact-value">Jhansi, Uttar Pradesh, India</span>
+              </div>
+            </div>
+
+            <div class="social-row">
+              <a href="https://github.com/ShivamPrajapati-7" target="_blank" rel="noopener noreferrer"
+                class="social-pill">GitHub</a>
+              <a href="https://www.linkedin.com/in/prajapatishivam07/" target="_blank" rel="noopener noreferrer"
+                class="social-pill">LinkedIn</a>
+              <a href="https://1drv.ms/b/c/06a5d13854c0d26c/IQByTWa-ZeIfS48166P0VfZKAcPEqFKuuFQtYDLXaAeKmOA?e=PramWe"
+                target="_blank" rel="noopener noreferrer" class="social-pill">Resume</a>
+            </div>
+          </div>
+
+          <form class="soft-card contact-form" id="contact-form" novalidate>
+            <h3>Send a Message</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="Full Name" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Internship Opportunity / Project Inquiry"
+                required />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Write your message here..."
+                required></textarea>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary" id="submit-btn">Send Message</button>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Shivam Prajapati. B.Tech CSE Portfolio.</p>
+      <a href="#intro" class="text-link">Back to top &uarr;</a>
     </div>
+  </footer>
 
-
-    <footer class="footer">
-        <p>© 2026 Shivam Prajapati Portfolio. All Rights Reserved.</p>
-    </footer>
-    </div>
-    <div class="loading-screen" id="loadingScreen" role="status" aria-live="polite" hidden>
-        <div class="loading-spinner" aria-hidden="true"></div>
-        <p>Sending your message...</p>
-    </div>
-    <script src="script.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-
-    <script>
-        emailjs.init("UkMKCLvjpXRtiRyT4");
-    </script>
-    <script src="https://cdn.rawgit.com/michalsnik/aos/2.3.4/dist/aos.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.min.js"></script>
-    <script>AOS.init();</script>
-    <script>
-        new Typed("#typing", {
-            strings: [
-                "Hii, I am Shivam Prajapati",
-                "Android Developer",
-                "Web Developer",
-                "Java Programmer",
-                "Data Analyst"
-            ],
-            typeSpeed: 80,
-            backSpeed: 50,
-            backDelay: 2000,
-            startDelay: 500,
-            loop: true,
-            showCursor: true,
-            cursorChar: "|"
-        });
-    </script>
+  <!-- Typed.js & EmailJS SDK -->
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="script.js"></script>
 </body>
 
 </html>
