@@ -1,1215 +1,803 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Aarav V. Sharma | B.Tech in Computer Science & Engineering</title>
-  <meta name="description" content="Portfolio of Aarav V. Sharma - Final year B.Tech Computer Science student specializing in Distributed Systems, High-Performance Computing, and Full-Stack Engineering.">
-  <meta name="keywords" content="B.Tech, Computer Science, Portfolio, Software Engineer, Distributed Systems, C++, Python, Next.js, Algorithms">
-  <meta name="author" content="Aarav V. Sharma">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shivam Prajapati | B.Tech CSE Portfolio</title>
+  <meta name="description"
+    content="Portfolio of Shivam Prajapati, B.Tech Computer Science & Engineering student at Sharda University Agra — Android (Kotlin), Java, Python, and Web Developer." />
 
-  <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="assets/crest.svg">
+  <!-- Google Font: Baloo Bhai 2 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhai+2:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
 
-  <!-- Google Fonts: Multi-Tier Professional Typographic System -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=JetBrains+Mono:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,600;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-
-  <!-- Stylesheet -->
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="styles.css" />
 </head>
+
 <body>
-
-  <!-- ======================================================================
-       Site Header & Classical Navigation
-       ====================================================================== -->
-  <header class="site-header" id="site-header">
-    <div class="container nav-container">
-      <!-- Monogram Brand -->
-      <a href="#hero" class="brand" aria-label="Home">
-        <img src="assets/crest.svg" alt="Academic Crest" class="brand-crest">
-        <div class="brand-text">
-          <span class="brand-name">AARAV <span>SHARMA</span></span>
-          <span class="brand-sub">B.Tech CSE • Class of '26</span>
-        </div>
-      </a>
-
-      <!-- Desktop Navigation Menu -->
-      <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
-        <a href="#about" class="nav-link">About</a>
-        <a href="#education" class="nav-link">Education</a>
-        <a href="#skills" class="nav-link">Skills</a>
-        <a href="#projects" class="nav-link">Projects</a>
-        <a href="#experience" class="nav-link">Experience</a>
-        <a href="#terminal" class="nav-link">Terminal</a>
-        <a href="#contact" class="nav-link">Contact</a>
-      </nav>
-
-      <!-- Nav Actions (Theme Switcher, CV Button & Mobile Toggle) -->
-      <div class="nav-actions">
-        <!-- Theme Toggle -->
-        <button class="theme-toggle-btn" id="theme-toggle-btn" aria-label="Toggle Color Theme" title="Toggle Theme (Oxford Navy / Ivory Parchment)">
-          <span id="theme-icon">☀️</span>
-        </button>
-
-        <!-- View Resume Button -->
-        <button class="btn btn-academic" id="open-resume-btn">
-          <span>CURRICULUM VITAE</span>
-        </button>
-
-        <!-- Mobile Menu Toggle Button -->
-        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation Menu">
-          ☰
-        </button>
-      </div>
-    </div>
-  </header>
-
   <main>
-    <!-- ====================================================================
-         Typography Showcase Ribbon (Deliberate Professional Font Pairing)
-         ==================================================================== -->
-    <aside class="typography-ribbon" aria-label="Typographic System Information">
-      <div class="container typography-ribbon-inner">
-        <div class="typography-ribbon-tag">
-          <span class="badge-status"><span class="pulse-dot"></span> OPEN FOR SDE ROLES</span>
-        </div>
-        <div class="typography-ribbon-tag font-mono">
-          <span>Typographic Rationale:</span>
-          <strong style="font-family: var(--font-display-crest);">Cinzel</strong> (Inscriptional) •
-          <strong style="font-family: var(--font-editorial);">Cormorant</strong> (Editorial) •
-          <strong style="font-family: var(--font-body);">Plus Jakarta</strong> (UI) •
-          <strong style="font-family: var(--font-mono);">JetBrains Mono</strong> (Code)
-        </div>
-        <div class="typography-ribbon-tag font-mono">
-          <span>CGPA: <strong>9.38/10.0</strong> (Top 3%)</span>
-        </div>
+    <!-- Continuous Connected Background Flow Line -->
+    <svg class="site-flow-svg" id="site-flow-svg" aria-hidden="true">
+      <path class="site-flow-path" id="site-flow-path" d="" />
+    </svg>
+
+    <!-- SECTION 1: INTRODUCTION -->
+    <section id="intro" class="intro-section">
+      <div class="container hero-top-bar" aria-label="External Profiles and Resume">
+        <a href="https://github.com/ShivamPrajapati-7" target="_blank" rel="noopener noreferrer"
+          class="hero-icon-btn" aria-label="GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/prajapatishivam07/" target="_blank" rel="noopener noreferrer"
+          class="hero-icon-btn" aria-label="LinkedIn" title="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+          </svg>
+        </a>
+        <a href="https://1drv.ms/b/c/06a5d13854c0d26c/IQByTWa-ZeIfS48166P0VfZKAcPEqFKuuFQtYDLXaAeKmOA?e=PramWe"
+          target="_blank" rel="noopener noreferrer" class="hero-resume-pill">Resume</a>
       </div>
-    </aside>
 
-    <!-- ====================================================================
-         Hero Section
-         ==================================================================== -->
-    <section class="hero" id="hero">
-      <div class="container hero-grid">
-        <!-- Hero Left Column -->
-        <div class="hero-content">
-          <div class="hero-meta-badges">
-            <span class="badge-academic">B.TECH CANDIDATE IN CSE</span>
-            <span class="badge-status"><span class="pulse-dot"></span> AVAILABLE FOR 2026/2027 ROLES</span>
-          </div>
-
-          <p class="hero-greeting">Salve &amp; Welcome — I Am</p>
-
+      <div class="container intro-grid">
+        <div class="intro-content">
           <h1 class="hero-title">
-            <span class="name-highlight">Aarav V. Sharma</span>
+            Hi<span class="hero-comma">,</span><br />
+            I am <span class="hero-name">Shivam Prajapati</span>
           </h1>
 
-          <!-- Typewriter Role Showcase -->
-          <div class="hero-typewriter-container" aria-live="polite">
-            <span>&gt; </span>
-            <span id="typewriter-text"></span>
-            <span class="typewriter-cursor"></span>
-          </div>
-
-          <p class="hero-bio">
-            Undergraduate software engineer bridging theoretical computer science with distributed, low-latency production systems. Passionate about concurrent programming, fault-tolerant consensus, and elegant software craft.
-          </p>
-
-          <div class="hero-cta-group">
-            <a href="#projects" class="btn btn-primary">
-              <span>EXPLORE PROJECTS</span>
-              <span>→</span>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary btn-square">
+              <span>Get in touch</span>
+              <span class="btn-arrow-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <line x1="7" y1="17" x2="17" y2="7" />
+                  <polyline points="7 7 17 7 17 17" />
+                </svg>
+              </span>
             </a>
-            <a href="#terminal" class="btn btn-outline">
-              <span class="font-mono">&gt;_</span>
-              <span>DEV TERMINAL</span>
+            <a href="#projects" class="btn btn-outline-square">Explore Projects</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <!-- Concentric Orbital Rings -->
+          <svg class="hero-orbits" viewBox="0 0 440 440" fill="none" aria-hidden="true">
+            <circle cx="220" cy="220" r="195" stroke="currentColor" stroke-width="1" />
+            <circle cx="220" cy="220" r="155" stroke="currentColor" stroke-width="1" stroke-dasharray="4 6" />
+          </svg>
+
+          <!-- Warm Amber Organic Splash -->
+          <svg class="hero-splash" viewBox="0 0 420 400" fill="none" aria-hidden="true">
+            <path
+              d="M96 92 C 155 30, 295 25, 345 96 C 392 162, 396 270, 328 326 C 266 376, 134 382, 74 316 C 18 254, 38 154, 96 92 Z"
+              fill="#ebb452" />
+            <circle cx="358" cy="148" r="24" fill="#ebb452" />
+            <circle cx="72" cy="176" r="18" fill="#ebb452" />
+          </svg>
+
+          <!-- Portrait Container -->
+          <div class="hero-portrait-frame">
+            <img src="Profile Photo/photo.jpeg" alt="Shivam Prajapati" />
+          </div>
+
+          <!-- Floating Skill Icon Chip -->
+          <div class="float-chip float-chip-icon" aria-hidden="true">
+            <img src="Skills/kotlin.png" alt="" />
+          </div>
+
+          <!-- Floating Role Badge (Top Right) -->
+          <div class="float-badge float-badge-top">
+            <strong class="float-badge-title"><span id="typed-role"></span></strong>
+            <span class="float-badge-sub">Kotlin · Java · Python</span>
+          </div>
+
+          <!-- Floating Credential Badge (Bottom Left) -->
+          <div class="float-badge float-badge-bottom">
+            <strong class="float-badge-title">B.Tech CSE</strong>
+            <span class="float-badge-sub">Sharda University, Agra</span>
+          </div>
+
+          <!-- Hand-drawn Squiggle Accent -->
+          <svg class="float-squiggle" viewBox="0 0 90 60" fill="none" aria-hidden="true">
+            <path d="M6 48 C 18 12, 40 16, 30 38 C 22 54, 48 48, 52 24 C 55 8, 72 16, 66 36 C 62 48, 82 42, 86 20"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+
+          <!-- Small Accent Orb -->
+          <span class="float-orb" aria-hidden="true"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: ABOUT ME (DARK CONTRAST BAND) -->
+    <section id="about" class="about-band">
+      <div class="container about-inner">
+        <h2 class="about-title">About Me</h2>
+        <p class="about-text">
+          Third-year B.Tech Computer Science &amp; Engineering student at Sharda University, Agra (2024–2028) and alumnus
+          of Don Bosco School, Jhansi. Passionate about crafting reliable Android applications in Kotlin, building clean
+          software in Java and Spring Boot, and exploring Python data analytics with NumPy, Pandas, Matplotlib, and Seaborn.
+        </p>
+
+        <div class="about-stats">
+          <div class="about-stat">
+            <span class="stat-num">11+</span>
+            <span class="stat-label">GitHub<br />Repositories</span>
+          </div>
+          <div class="about-stat">
+            <span class="stat-num">6+</span>
+            <span class="stat-label">Internships<br />&amp; Certificates</span>
+          </div>
+          <div class="about-stat">
+            <span class="stat-num">3rd</span>
+            <span class="stat-label">Year B.Tech<br />CSE Student</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle Tilted Accent Block -->
+      <div class="about-deco-rect" aria-hidden="true"></div>
+    </section>
+
+    <!-- SECTION 3: SKILLS -->
+    <section id="skills" class="full-section skills-section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Technical Capabilities</p>
+          <h2 class="section-title">Core <span class="serif-accent">Skills</span> &amp; Tools</h2>
+          <p class="section-subtitle">
+            Languages, mobile frameworks, backend tools, and databases I use to build real-world applications.
+          </p>
+        </div>
+
+        <div class="skills-icon-grid">
+          <div class="soft-card skill-tile">
+            <img src="Skills/java.png" alt="Java" />
+            <span>Java</span>
+          </div>
+          <div class="soft-card skill-tile">
+            <img src="Skills/kotlin.png" alt="Kotlin" />
+            <span>Kotlin</span>
+          </div>
+          <div class="soft-card skill-tile">
+            <img src="Skills/Pyhton.png" alt="Python" />
+            <span>Python</span>
+          </div>
+          <div class="soft-card skill-tile">
+            <img src="Skills/C.png" alt="C" />
+            <span>C</span>
+          </div>
+          <div class="soft-card skill-tile">
+            <img src="Skills/C++.png" alt="C++" />
+            <span>C++</span>
+          </div>
+          <div class="soft-card skill-tile">
+            <img src="Skills/html.png" alt="HTML5" />
+            <span>HTML5</span>
+          </div>
+          <div class="soft-card skill-tile">
+            <img src="Skills/css3.png" alt="CSS3" />
+            <span>CSS3</span>
+          </div>
+          <div class="soft-card skill-tile">
+            <img src="Skills/jss.png" alt="JavaScript" />
+            <span>JavaScript</span>
+          </div>
+          <div class="soft-card skill-tile">
+            <img src="Skills/Spring Boot.png" alt="Spring Boot" />
+            <span>Spring Boot</span>
+          </div>
+          <div class="soft-card skill-tile">
+            <img src="Skills/My sql.png" alt="MySQL" />
+            <span>MySQL</span>
+          </div>
+          <div class="soft-card skill-tile">
+            <img src="Skills/Android Studio.png" alt="Android Studio" />
+            <span>Android Studio</span>
+          </div>
+          <div class="soft-card skill-tile">
+            <img src="Skills/Git.png" alt="Git" />
+            <span>Git</span>
+          </div>
+          <div class="soft-card skill-tile">
+            <img src="Skills/Git Hub.png" alt="GitHub" />
+            <span>GitHub</span>
+          </div>
+        </div>
+
+        <div class="soft-card skills-extra">
+          <span class="skills-extra-label">Also Exploring &amp; Applying:</span>
+          <div class="tag-list">
+            <span class="tag">Data Structures &amp; Algorithms</span>
+            <span class="tag">Firebase &amp; Firestore</span>
+            <span class="tag">TensorFlow Lite</span>
+            <span class="tag">NumPy</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">Matplotlib</span>
+            <span class="tag">Seaborn</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: PROJECTS -->
+    <section id="projects" class="projects-section">
+      <div class="container projects-shell">
+        <div class="recent-projects-header">
+          <div class="recent-title-wrap">
+            <svg class="title-sketch-rings" viewBox="0 0 220 96" fill="none" aria-hidden="true">
+              <ellipse cx="110" cy="48" rx="92" ry="34" transform="rotate(-6 110 48)" stroke="currentColor"
+                stroke-width="1.1" />
+              <ellipse cx="108" cy="49" rx="98" ry="30" transform="rotate(4 108 49)" stroke="currentColor"
+                stroke-width="0.9" />
+              <ellipse cx="112" cy="46" rx="84" ry="38" transform="rotate(-1 112 46)" stroke="currentColor"
+                stroke-width="0.8" />
+            </svg>
+            <h2 class="recent-projects-title">Recent Project</h2>
+          </div>
+        </div>
+
+        <div class="projects-showcase" id="projects-showcase">
+          <button type="button" class="showcase-row-arrow showcase-row-prev" id="proj-prev"
+            aria-label="Previous project" title="Previous project">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6" />
+            </svg>
+          </button>
+
+          <button type="button" class="showcase-row-arrow showcase-row-next" id="proj-next"
+            aria-label="Next project" title="Next project">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6" />
+            </svg>
+          </button>
+
+          <div class="showcase-track" id="showcase-track">
+            <!-- Project 1: Reboot Earth -->
+            <article class="showcase-card is-active" data-project-index="0">
+              <div class="showcase-stage stage-earth">
+                <span class="stage-doodle-dots" aria-hidden="true"></span>
+                <div class="phone-trio">
+                  <div class="mini-phone phone-light phone-left">
+                    <div class="phone-bar"></div>
+                    <div class="phone-eyebrow">Camera Scan</div>
+                    <div class="phone-scan-box">
+                      <span class="scan-corner"></span>
+                      <span class="scan-label">Plastic Bottle</span>
+                    </div>
+                    <div class="phone-pill-btn">Classify</div>
+                  </div>
+                  <div class="mini-phone phone-amber phone-center">
+                    <div class="phone-bar"></div>
+                    <div class="phone-heading">Recyclable</div>
+                    <div class="phone-chip-grid">
+                      <span class="chip-box chip-rose">Hazard</span>
+                      <span class="chip-box chip-sage">Organic</span>
+                      <span class="chip-box chip-navy">Recycle</span>
+                      <span class="chip-box chip-muted">General</span>
+                    </div>
+                    <div class="phone-stat-pill">94% Confidence</div>
+                  </div>
+                  <div class="mini-phone phone-dark phone-right">
+                    <div class="phone-bar"></div>
+                    <div class="phone-circle-orb"></div>
+                    <div class="phone-line-title">Disposal Guide</div>
+                    <div class="phone-mini-bars">
+                      <span></span><span></span><span></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="showcase-info">
+                <div class="showcase-copy">
+                  <h3 class="showcase-title">Reboot Earth</h3>
+                  <p class="showcase-desc">
+                    AI-powered Android app classifying waste into 4 categories using EfficientNetB0 &amp; TensorFlow Lite.
+                  </p>
+                  <div class="showcase-links-bar">
+                    <span class="showcase-stack">Kotlin · TensorFlow Lite · Android Studio</span>
+                    <a href="https://github.com/ShivamPrajapati-7/Reboot-Earth" target="_blank"
+                      rel="noopener noreferrer" class="showcase-gh-link">GitHub &rarr;</a>
+                  </div>
+                </div>
+                <a href="Projects/Reboot_Earth.html" target="_blank" class="showcase-arrow-btn"
+                  aria-label="Open Reboot Earth project details" title="Project Details">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7" />
+                    <polyline points="7 7 17 7 17 17" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+
+            <!-- Project 2: Transparenzy -->
+            <article class="showcase-card is-next" data-project-index="1">
+              <div class="showcase-stage stage-safety">
+                <div class="phone-trio">
+                  <div class="mini-phone phone-light phone-left">
+                    <div class="phone-bar"></div>
+                    <div class="phone-eyebrow">Shake + Vol Up</div>
+                    <div class="phone-sos-circle">SOS</div>
+                    <div class="phone-pill-btn">Armed</div>
+                  </div>
+                  <div class="mini-phone phone-dark phone-center">
+                    <div class="phone-bar"></div>
+                    <div class="phone-heading">Live GPS</div>
+                    <div class="phone-map-card">
+                      <span>27.1767° N</span>
+                      <span>78.0081° E</span>
+                    </div>
+                    <div class="phone-stat-pill">SMS Ready</div>
+                  </div>
+                  <div class="mini-phone phone-light phone-right">
+                    <div class="phone-bar"></div>
+                    <div class="phone-line-title">Contacts</div>
+                    <div class="phone-mini-bars">
+                      <span></span><span></span><span></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="showcase-info">
+                <div class="showcase-copy">
+                  <h3 class="showcase-title">Transparenzy</h3>
+                  <p class="showcase-desc">
+                    Android SOS safety app sending live GPS location via SMS via shake gesture and volume-up trigger.
+                  </p>
+                  <div class="showcase-links-bar">
+                    <span class="showcase-stack">Kotlin · GPS Location · SMS API</span>
+                    <a href="https://github.com/ShivamPrajapati-7/Tranzparency" target="_blank"
+                      rel="noopener noreferrer" class="showcase-gh-link">GitHub &rarr;</a>
+                  </div>
+                </div>
+                <a href="Projects/transparenzy.html" target="_blank" class="showcase-arrow-btn"
+                  aria-label="Open Transparenzy project details" title="Project Details">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7" />
+                    <polyline points="7 7 17 7 17 17" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+
+            <!-- Project 3: Hospital Appointment System -->
+            <article class="showcase-card" data-project-index="2">
+              <div class="showcase-stage stage-health">
+                <div class="phone-trio">
+                  <div class="mini-phone phone-light phone-left">
+                    <div class="phone-bar"></div>
+                    <div class="phone-eyebrow">Specialists</div>
+                    <div class="phone-mini-bars">
+                      <span></span><span></span><span></span>
+                    </div>
+                    <div class="phone-pill-btn">Select</div>
+                  </div>
+                  <div class="mini-phone phone-light phone-center">
+                    <div class="phone-bar"></div>
+                    <div class="phone-heading">Book Slot</div>
+                    <div class="phone-chip-grid">
+                      <span class="chip-box chip-navy">10:30 AM</span>
+                      <span class="chip-box chip-muted">11:15 AM</span>
+                      <span class="chip-box chip-muted">02:00 PM</span>
+                      <span class="chip-box chip-sage">Confirm</span>
+                    </div>
+                    <div class="phone-stat-pill">Firestore Sync</div>
+                  </div>
+                  <div class="mini-phone phone-dark phone-right">
+                    <div class="phone-bar"></div>
+                    <div class="phone-circle-orb"></div>
+                    <div class="phone-line-title">Confirmed</div>
+                    <div class="phone-mini-bars">
+                      <span></span><span></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="showcase-info">
+                <div class="showcase-copy">
+                  <h3 class="showcase-title">Hospital Appointment System</h3>
+                  <p class="showcase-desc">
+                    Material Design 3 &amp; Cloud Firestore app connecting patients and doctors for real-time slot booking.
+                  </p>
+                  <div class="showcase-links-bar">
+                    <span class="showcase-stack">Kotlin · Firebase · Material 3</span>
+                    <a href="https://github.com/ShivamPrajapati-7/Hospital-Appointment-System" target="_blank"
+                      rel="noopener noreferrer" class="showcase-gh-link">GitHub &rarr;</a>
+                  </div>
+                </div>
+                <a href="Projects/hospital_appointment_system.html" target="_blank" class="showcase-arrow-btn"
+                  aria-label="Open Hospital Appointment System project details" title="Project Details">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7" />
+                    <polyline points="7 7 17 7 17 17" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+
+            <!-- Project 4: Brain Arena -->
+            <article class="showcase-card" data-project-index="3">
+              <div class="showcase-stage stage-quiz">
+                <div class="phone-trio">
+                  <div class="mini-phone phone-light phone-left">
+                    <div class="phone-bar"></div>
+                    <div class="phone-eyebrow">4 Modes</div>
+                    <div class="phone-chip-grid">
+                      <span class="chip-box chip-sage">+</span>
+                      <span class="chip-box chip-rose">&minus;</span>
+                      <span class="chip-box chip-navy">&times;</span>
+                      <span class="chip-box chip-muted">&divide;</span>
+                    </div>
+                  </div>
+                  <div class="mini-phone phone-amber phone-center">
+                    <div class="phone-bar"></div>
+                    <div class="phone-heading">14 &times; 8 = ?</div>
+                    <div class="phone-stat-pill">Score: 180</div>
+                    <div class="phone-pill-btn">Submit</div>
+                  </div>
+                  <div class="mini-phone phone-dark phone-right">
+                    <div class="phone-bar"></div>
+                    <div class="phone-line-title">Lives: 3</div>
+                    <div class="phone-mini-bars">
+                      <span></span><span></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="showcase-info">
+                <div class="showcase-copy">
+                  <h3 class="showcase-title">Brain Arena</h3>
+                  <p class="showcase-desc">
+                    Interactive Android math quiz game with four arithmetic modes, random generation, score &amp; lives.
+                  </p>
+                  <div class="showcase-links-bar">
+                    <span class="showcase-stack">Kotlin · Android Studio · XML</span>
+                    <a href="https://github.com/ShivamPrajapati-7/Brain-Arena" target="_blank"
+                      rel="noopener noreferrer" class="showcase-gh-link">GitHub &rarr;</a>
+                  </div>
+                </div>
+                <a href="Projects/brain_arena.html" target="_blank" class="showcase-arrow-btn"
+                  aria-label="Open Brain Arena project details" title="Project Details">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7" />
+                    <polyline points="7 7 17 7 17 17" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+
+            <!-- Project 5: To-Do-List -->
+            <article class="showcase-card" data-project-index="4">
+              <div class="showcase-stage stage-todo">
+                <div class="phone-trio">
+                  <div class="mini-phone phone-light phone-left">
+                    <div class="phone-bar"></div>
+                    <div class="phone-eyebrow">New Task</div>
+                    <div class="phone-mini-bars">
+                      <span></span><span></span>
+                    </div>
+                    <div class="phone-pill-btn">+ Add</div>
+                  </div>
+                  <div class="mini-phone phone-light phone-center">
+                    <div class="phone-bar"></div>
+                    <div class="phone-heading">Daily Tasks</div>
+                    <div class="phone-mini-bars">
+                      <span></span><span></span><span></span>
+                    </div>
+                    <div class="phone-stat-pill">RecyclerView</div>
+                  </div>
+                  <div class="mini-phone phone-dark phone-right">
+                    <div class="phone-bar"></div>
+                    <div class="phone-line-title">Completed</div>
+                    <div class="phone-mini-bars">
+                      <span></span><span></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="showcase-info">
+                <div class="showcase-copy">
+                  <h3 class="showcase-title">To-Do-List</h3>
+                  <p class="showcase-desc">
+                    Clean task management Android app to create, update, complete, and delete daily tasks effortlessly.
+                  </p>
+                  <div class="showcase-links-bar">
+                    <span class="showcase-stack">Kotlin · RecyclerView · Android Studio</span>
+                    <a href="https://github.com/ShivamPrajapati-7/To-Do-List" target="_blank"
+                      rel="noopener noreferrer" class="showcase-gh-link">GitHub &rarr;</a>
+                  </div>
+                </div>
+                <a href="Projects/To-Do-List.html" target="_blank" class="showcase-arrow-btn"
+                  aria-label="Open To-Do-List project details" title="Project Details">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7" />
+                    <polyline points="7 7 17 7 17 17" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+
+            <!-- Project 6: Numora -->
+            <article class="showcase-card is-prev" data-project-index="5">
+              <div class="showcase-stage stage-calc">
+                <div class="phone-trio">
+                  <div class="mini-phone phone-dark phone-left">
+                    <div class="phone-bar"></div>
+                    <div class="phone-eyebrow">2,480 + 165</div>
+                    <div class="phone-heading">= 2,645</div>
+                    <div class="phone-chip-grid">
+                      <span class="chip-box chip-muted">7</span>
+                      <span class="chip-box chip-muted">8</span>
+                      <span class="chip-box chip-muted">9</span>
+                      <span class="chip-box chip-navy">+</span>
+                    </div>
+                  </div>
+                  <div class="mini-phone phone-light phone-center">
+                    <div class="phone-bar"></div>
+                    <div class="phone-heading">Numora</div>
+                    <div class="phone-chip-grid">
+                      <span class="chip-box chip-muted">4</span>
+                      <span class="chip-box chip-muted">5</span>
+                      <span class="chip-box chip-muted">6</span>
+                      <span class="chip-box chip-navy">&minus;</span>
+                    </div>
+                    <div class="phone-stat-pill">Fast &amp; Clean</div>
+                  </div>
+                  <div class="mini-phone phone-light phone-right">
+                    <div class="phone-bar"></div>
+                    <div class="phone-line-title">Responsive</div>
+                    <div class="phone-mini-bars">
+                      <span></span><span></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="showcase-info">
+                <div class="showcase-copy">
+                  <h3 class="showcase-title">Numora</h3>
+                  <p class="showcase-desc">
+                    Lightweight Kotlin Android calculator built for fast arithmetic operations and responsive layouts.
+                  </p>
+                  <div class="showcase-links-bar">
+                    <span class="showcase-stack">Kotlin · Android Studio · UI Design</span>
+                    <a href="https://github.com/ShivamPrajapati-7/Numora" target="_blank" rel="noopener noreferrer"
+                      class="showcase-gh-link">GitHub &rarr;</a>
+                  </div>
+                </div>
+                <a href="Projects/Numor.html" target="_blank" class="showcase-arrow-btn"
+                  aria-label="Open Numora project details" title="Project Details">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7" />
+                    <polyline points="7 7 17 7 17 17" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <div class="showcase-controls">
+            <div class="showcase-dots" id="showcase-dots" aria-label="Select project">
+              <button type="button" class="showcase-dot active" data-index="0" aria-label="Reboot Earth"></button>
+              <button type="button" class="showcase-dot" data-index="1" aria-label="Transparenzy"></button>
+              <button type="button" class="showcase-dot" data-index="2"
+                aria-label="Hospital Appointment System"></button>
+              <button type="button" class="showcase-dot" data-index="3" aria-label="Brain Arena"></button>
+              <button type="button" class="showcase-dot" data-index="4" aria-label="To-Do-List"></button>
+              <button type="button" class="showcase-dot" data-index="5" aria-label="Numora"></button>
+            </div>
+
+            <button type="button" class="see-more-btn" id="projects-see-more" aria-expanded="false">
+              See More
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: INTERNSHIPS & CERTIFICATES -->
+    <section id="credentials" class="full-section credentials-section">
+      <div class="container">
+        <div class="section-header credentials-header">
+          <div>
+            <p class="eyebrow">Background &amp; Credentials</p>
+            <h2 class="section-title"><span class="serif-accent">Internships</span> &amp; Certificates</h2>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter internships and certificates">
+            <button class="tab-btn active" role="tab" aria-selected="true" data-filter="all">All</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-filter="experience">Internships</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-filter="certificate">Certificates</button>
+          </div>
+        </div>
+
+        <div class="credentials-grid" id="credentials-grid">
+          <article class="soft-card credential-card" data-type="experience">
+            <a href="certificates/web_internship.jpg" target="_blank" class="credential-thumb">
+              <img src="certificates/web_internship.jpg" alt="Web Development Internship Certificate" loading="lazy" />
             </a>
-            <a href="#contact" class="btn btn-outline">
-              <span>GET IN TOUCH</span>
+            <div class="credential-meta">
+              <span class="badge badge-exp">Internship</span>
+              <a href="certificates/web_internship.jpg" target="_blank" class="text-link">View &rarr;</a>
+            </div>
+            <h3>Web Development Internship</h3>
+            <p class="credential-org">Cognifyz Technologies</p>
+          </article>
+
+          <article class="soft-card credential-card" data-type="experience">
+            <a href="certificates/niit cyber certificate.png" target="_blank" class="credential-thumb">
+              <img src="certificates/niit cyber certificate.png" alt="Cyber Security AI Prime Internship Certificate"
+                loading="lazy" />
             </a>
-          </div>
+            <div class="credential-meta">
+              <span class="badge badge-exp">Internship</span>
+              <a href="certificates/niit cyber certificate.png" target="_blank" class="text-link">View &rarr;</a>
+            </div>
+            <h3>Cyber Security AI Prime Internship</h3>
+            <p class="credential-org">NIIT Foundation</p>
+          </article>
 
-          <!-- Hero Academic Stats Row -->
-          <div class="hero-stats-row">
-            <div class="stat-item">
-              <span class="stat-value">9.38</span>
-              <span class="stat-label">Cumulative CGPA</span>
-              <span class="stat-sub">Scale of 10.0</span>
+          <article class="soft-card credential-card" data-type="experience">
+            <a href="certificates/Cyber_Internship.jpg" target="_blank" class="credential-thumb">
+              <img src="certificates/Cyber_Internship.jpg" alt="Cyber Security Internship Certificate" loading="lazy" />
+            </a>
+            <div class="credential-meta">
+              <span class="badge badge-exp">Internship</span>
+              <a href="certificates/Cyber_Internship.jpg" target="_blank" class="text-link">View &rarr;</a>
             </div>
-            <div class="stat-item">
-              <span class="stat-value">650+</span>
-              <span class="stat-label">DSA &amp; CP Solved</span>
-              <span class="stat-sub">LeetCode Knight (2054)</span>
-            </div>
-            <div class="stat-item">
-              <span class="stat-value">8+</span>
-              <span class="stat-label">Production Builds</span>
-              <span class="stat-sub">Distributed &amp; Full-Stack</span>
-            </div>
-            <div class="stat-item">
-              <span class="stat-value">2x</span>
-              <span class="stat-label">Hackathons Won</span>
-              <span class="stat-sub">National 1st Place</span>
-            </div>
-          </div>
-        </div>
+            <h3>Cyber Security Internship</h3>
+            <p class="credential-org">Amroha Police</p>
+          </article>
 
-        <!-- Hero Right Column: Interactive Profile Inspector -->
-        <div class="hero-card-container">
-          <div class="terminal-card">
-            <div class="terminal-header">
-              <div class="terminal-dots">
-                <span class="terminal-dot red"></span>
-                <span class="terminal-dot yellow"></span>
-                <span class="terminal-dot green"></span>
-              </div>
-              <span class="terminal-title">aarav@workstation: ~/candidate-spec.json</span>
-              <span class="terminal-badge font-mono">v2.6.0</span>
+          <article class="soft-card credential-card" data-type="certificate">
+            <a href="certificates/Flag_hunting.jpg" target="_blank" class="credential-thumb">
+              <img src="certificates/Flag_hunting.jpg" alt="Flag Hunter 2.1 Certificate" loading="lazy" />
+            </a>
+            <div class="credential-meta">
+              <span class="badge badge-cert">Certificate</span>
+              <a href="certificates/Flag_hunting.jpg" target="_blank" class="text-link">View &rarr;</a>
             </div>
+            <h3>Flag Hunter 2.1</h3>
+            <p class="credential-org">Amroha Police &amp; Securium X</p>
+          </article>
 
-            <!-- Card Tabs -->
-            <div class="terminal-tabs" role="tablist">
-              <button class="terminal-tab-btn active" data-tab="tab-profile">Profile.json</button>
-              <button class="terminal-tab-btn" data-tab="tab-coursework">Coursework.h</button>
-              <button class="terminal-tab-btn" data-tab="tab-philosophy">Pillars.rs</button>
+          <article class="soft-card credential-card" data-type="certificate">
+            <a href="certificates/c++.png" target="_blank" class="credential-thumb">
+              <img src="certificates/c++.png" alt="C++ Programming Certificate" loading="lazy" />
+            </a>
+            <div class="credential-meta">
+              <span class="badge badge-cert">Certificate</span>
+              <a href="certificates/c++.png" target="_blank" class="text-link">View &rarr;</a>
             </div>
+            <h3>C++ Programming</h3>
+            <p class="credential-org">Udemy</p>
+          </article>
 
-            <!-- Tab 1: Profile JSON -->
-            <div class="terminal-body" id="tab-profile">
-<pre><code>{
-  <span class="syntax-key">"candidate"</span>: <span class="syntax-string">"Aarav V. Sharma"</span>,
-  <span class="syntax-key">"degree"</span>: <span class="syntax-string">"B.Tech in Computer Science &amp; Engg."</span>,
-  <span class="syntax-key">"expectedGraduation"</span>: <span class="syntax-string">"May 2027"</span>,
-  <span class="syntax-key">"academicRank"</span>: <span class="syntax-string">"Top 3% of CSE Cohort"</span>,
-  <span class="syntax-key">"cgpa"</span>: <span class="syntax-number">9.38</span>,
-  <span class="syntax-key">"primaryLanguages"</span>: [
-    <span class="syntax-string">"C++20"</span>, <span class="syntax-string">"Python"</span>, <span class="syntax-string">"TypeScript"</span>, <span class="syntax-string">"Go"</span>
-  ],
-  <span class="syntax-key">"coreFocus"</span>: [
-    <span class="syntax-string">"Distributed Consensus (Raft)"</span>,
-    <span class="syntax-string">"High-Throughput Ingestion (Kafka/Redis)"</span>,
-    <span class="syntax-string">"Scalable Full-Stack Architecture"</span>
-  ],
-  <span class="syntax-key">"activelySeeking"</span>: <span class="syntax-boolean">true</span>
-}</code></pre>
+          <article class="soft-card credential-card" data-type="certificate">
+            <a href="certificates/Web_Wizard.jpg" target="_blank" class="credential-thumb">
+              <img src="certificates/Web_Wizard.jpg" alt="Web Wizardry Week Quiz Certificate" loading="lazy" />
+            </a>
+            <div class="credential-meta">
+              <span class="badge badge-cert">Certificate</span>
+              <a href="certificates/Web_Wizard.jpg" target="_blank" class="text-link">View &rarr;</a>
             </div>
-
-            <!-- Tab 2: Coursework Header -->
-            <div class="terminal-body" id="tab-coursework" style="display: none;">
-<pre><code><span class="syntax-comment">// Core Academic Rigor — IIT/NIT Curriculum</span>
-<span class="syntax-key">#ifndef</span> COURSEWORK_H
-<span class="syntax-key">#define</span> COURSEWORK_H
-
-<span class="syntax-key">struct</span> <span class="syntax-string">Curriculum</span> {
-  <span class="syntax-key">const char*</span> algorithms = <span class="syntax-string">"Advanced DSA &amp; Complexity Analysis (Grade: S)"</span>;
-  <span class="syntax-key">const char*</span> os         = <span class="syntax-string">"Operating Systems &amp; POSIX Kernel (Grade: A+)"</span>;
-  <span class="syntax-key">const char*</span> dbms       = <span class="syntax-string">"Database Systems &amp; Query Optimization"</span>;
-  <span class="syntax-key">const char*</span> networks   = <span class="syntax-string">"Computer Networks &amp; Socket Architecture"</span>;
-  <span class="syntax-key">const char*</span> sysDesign  = <span class="syntax-string">"Distributed Systems &amp; Cloud Primitives"</span>;
-  <span class="syntax-key">const char*</span> compilers  = <span class="syntax-string">"Compiler Construction &amp; Automata Theory"</span>;
-};
-
-<span class="syntax-key">#endif</span></code></pre>
-            </div>
-
-            <!-- Tab 3: Pillars -->
-            <div class="terminal-body" id="tab-philosophy" style="display: none;">
-<pre><code><span class="syntax-comment">// Engineering Philosophy</span>
-<span class="syntax-key">pub enum</span> <span class="syntax-string">Pillar</span> {
-  <span class="syntax-string">FirstPrinciples</span> {
-    focus: <span class="syntax-string">"Memory hierarchies, I/O buffers &amp; cache locality"</span>
-  },
-  <span class="syntax-string">DeterministicReliability</span> {
-    approach: <span class="syntax-string">"Treat network partitions as standard runtime states"</span>
-  },
-  <span class="syntax-string">AcademicCraftsmanship</span> {
-    standard: <span class="syntax-string">"Peer-reviewed theory verified with clean production code"</span>
-  }
-}</code></pre>
-            </div>
-          </div>
+            <h3>Web Wizardry Week Quiz</h3>
+            <p class="credential-org">Access Denied Club</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- ====================================================================
-         About Me & Engineering Philosophy
-         ==================================================================== -->
-    <section class="section" id="about">
+    <!-- SECTION 5: CONTACT ME -->
+    <section id="contact" class="full-section contact-section">
       <div class="container">
         <div class="section-header">
-          <span class="section-kicker">CURRICULUM &amp; ETHOS</span>
-          <h2 class="section-title">Academic Background &amp; Engineering Philosophy</h2>
+          <p class="eyebrow">Let’s Connect</p>
+          <h2 class="section-title">Contact <span class="serif-accent">Me</span></h2>
           <p class="section-subtitle">
-            Synthesizing computer science theory, hardware awareness, and pragmatic cloud-native software craft.
-          </p>
-        </div>
-
-        <div class="about-grid">
-          <!-- Portrait & Quick Specs Card -->
-          <div class="about-portrait-card">
-            <img src="assets/crest.svg" alt="Academic Monogram Crest" class="about-crest-badge">
-            <img src="assets/avatar.svg" alt="Aarav V. Sharma Portrait" class="about-portrait-img">
-            <h3 class="about-portrait-name">Aarav V. Sharma</h3>
-            <p class="about-portrait-title">Candidate for B.Tech in CSE</p>
-
-            <div class="about-quick-specs">
-              <div class="spec-row">
-                <span class="spec-key">Degree:</span>
-                <span class="spec-value">B.Tech (CSE)</span>
-              </div>
-              <div class="spec-row">
-                <span class="spec-key">Cohort:</span>
-                <span class="spec-value">Class of 2026/27</span>
-              </div>
-              <div class="spec-row">
-                <span class="spec-key">Academic CGPA:</span>
-                <span class="spec-value" style="color: var(--accent-emerald);">9.38 / 10.0</span>
-              </div>
-              <div class="spec-row">
-                <span class="spec-key">Department Rank:</span>
-                <span class="spec-value">Top 3%</span>
-              </div>
-              <div class="spec-row">
-                <span class="spec-key">Location:</span>
-                <span class="spec-value">India (Open to Relocate)</span>
-              </div>
-              <div class="spec-row">
-                <span class="spec-key">Primary Focus:</span>
-                <span class="spec-value">Distributed Systems &amp; SDE</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Academic Narrative & Pillars -->
-          <div class="about-narrative">
-            <blockquote class="academic-quote">
-              "True systems engineering begins when we look past high-level abstractions to master operating system primitives, cache behavior, and network reliability."
-            </blockquote>
-
-            <p>
-              I am an engineering undergraduate specializing in Computer Science. My academic journey has been driven by a fascination with how computers communicate at scale. Whether designing a lock-free consensus state machine in C++ or developing high-frequency telemetry dashboards in Next.js and Go, I treat every system with algorithmic discipline and verifiable benchmarking.
-            </p>
-
-            <p>
-              Beyond the classroom, I lead the ACM Student Chapter, organizing workshops for over 120+ undergraduates, and conduct directed research on NUMA cache architectures. I believe the best engineers are relentless learners who bridge the gap between academic research papers and scalable production software.
-            </p>
-
-            <!-- 3 Engineering Pillars -->
-            <div class="philosophy-grid">
-              <div class="pillar-card">
-                <div class="pillar-number">I</div>
-                <h4 class="pillar-title">First-Principles Thinking</h4>
-                <p class="pillar-desc">
-                  Understanding CPU cache hierarchies, memory alignment, and network sockets before reaching for high-level frameworks.
-                </p>
-              </div>
-
-              <div class="pillar-card">
-                <div class="pillar-number">II</div>
-                <h4 class="pillar-title">Deterministic Reliability</h4>
-                <p class="pillar-desc">
-                  Designing for catastrophic node failure as an ordinary event through idempotent APIs, consensus, and comprehensive telemetry.
-                </p>
-              </div>
-
-              <div class="pillar-card">
-                <div class="pillar-number">III</div>
-                <h4 class="pillar-title">Scholastic Craftsmanship</h4>
-                <p class="pillar-desc">
-                  Pairing algorithmic time/space bounds with clean, readable, self-documenting code and automated test coverage.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ====================================================================
-         Education & Academic Rigor Section
-         ==================================================================== -->
-    <section class="section" id="education" style="background: var(--bg-secondary);">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">ACADEMIC FOUNDATIONS</span>
-          <h2 class="section-title">Education &amp; Coursework</h2>
-          <p class="section-subtitle">
-            A rigorous engineering curriculum rooted in mathematics, theoretical computer science, and systems development.
-          </p>
-        </div>
-
-        <div class="education-timeline" id="education-timeline-container">
-          <!-- Populated dynamically via JS or rendered default below -->
-          <div class="edu-item">
-            <div class="edu-item-marker"></div>
-            <div class="edu-card">
-              <div class="edu-card-top">
-                <div>
-                  <h3 class="edu-degree">Bachelor of Technology (B.Tech) in Computer Science &amp; Engineering</h3>
-                  <div class="edu-institution">Premier National Institute of Technology / IIT System</div>
-                  <div class="edu-distinction">Dean's Academic Merit List — 5 Consecutive Semesters (Top 3% of Department)</div>
-                </div>
-                <div class="edu-badge-group">
-                  <span class="edu-duration">2023 — 2027 (Expected May 2027)</span>
-                  <span class="edu-grade">CGPA: 9.38 / 10.0</span>
-                </div>
-              </div>
-
-              <div class="edu-coursework-title">Key Core Engineering Coursework:</div>
-              <div class="coursework-chips">
-                <span class="course-chip">Data Structures &amp; Algorithms</span>
-                <span class="course-chip">Operating Systems &amp; Kernel Primitives</span>
-                <span class="course-chip">Database Management Systems (DBMS)</span>
-                <span class="course-chip">Computer Networks &amp; Socket Programming</span>
-                <span class="course-chip">Distributed Systems &amp; Cloud Infrastructure</span>
-                <span class="course-chip">Compiler Design &amp; Automata Theory</span>
-                <span class="course-chip">Object-Oriented System Design (HLD/LLD)</span>
-                <span class="course-chip">Discrete Mathematics &amp; Probability</span>
-              </div>
-
-              <ul class="edu-highlights">
-                <li>Authored undergraduate thesis research on optimizing Raft leader election times under high network variance.</li>
-                <li>Served as Teaching Assistant for CS101: Introduction to Algorithmic Problem Solving in C++.</li>
-                <li>Elected President of the ACM Student Chapter; directed nationwide hackathon with 1,200+ participants.</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="edu-item">
-            <div class="edu-item-marker"></div>
-            <div class="edu-card">
-              <div class="edu-card-top">
-                <div>
-                  <h3 class="edu-degree">Senior Secondary School Examination (CBSE Class XII)</h3>
-                  <div class="edu-institution">Delhi Public School, R.K. Puram</div>
-                  <div class="edu-distinction">Merit Certificate in Mathematics &amp; Computer Science</div>
-                </div>
-                <div class="edu-badge-group">
-                  <span class="edu-duration">2021 — 2023</span>
-                  <span class="edu-grade">Score: 97.4%</span>
-                </div>
-              </div>
-
-              <div class="edu-coursework-title">Specialization:</div>
-              <div class="coursework-chips">
-                <span class="course-chip">Advanced Calculus &amp; Linear Algebra</span>
-                <span class="course-chip">Classical Mechanics &amp; Electromagnetism</span>
-                <span class="course-chip">Python Programming &amp; SQL</span>
-              </div>
-
-              <ul class="edu-highlights">
-                <li>Achieved School Rank 1 in National Cyber Olympiad (NCO) and Regional Mathematics Olympiad Qualifier.</li>
-                <li>President of High School Computer Club; established school's first algorithmic competitive coding circle.</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ====================================================================
-         Technical Skills Matrix
-         ==================================================================== -->
-    <section class="section" id="skills">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">ENGINEERING TOOLKIT</span>
-          <h2 class="section-title">Technical Expertise &amp; Competencies</h2>
-          <p class="section-subtitle">
-            Languages, frameworks, systems infrastructure, and computer science core principles.
-          </p>
-        </div>
-
-        <!-- Skills Filter Tabs -->
-        <div class="skills-filter-tabs" id="skills-filter-tabs">
-          <button class="filter-tab-btn active" data-filter="all">All Disciplines</button>
-          <button class="filter-tab-btn" data-filter="languages">Programming Languages</button>
-          <button class="filter-tab-btn" data-filter="systems">Systems &amp; Cloud</button>
-          <button class="filter-tab-btn" data-filter="fundamentals">CS Fundamentals</button>
-          <button class="filter-tab-btn" data-filter="tools">DevOps &amp; Tools</button>
-        </div>
-
-        <div class="skills-grid" id="skills-grid-container">
-          <!-- Category 1: Languages -->
-          <div class="skill-category-card" data-category="languages">
-            <div class="skill-cat-header">
-              <div class="skill-cat-icon font-mono">&lt;/&gt;</div>
-              <h3 class="skill-cat-title">Programming Languages</h3>
-            </div>
-            <div class="skill-item-list">
-              <div class="skill-item">
-                <div class="skill-item-header">
-                  <span class="skill-item-name">C++ (17/20)</span>
-                  <span class="skill-item-level">Advanced</span>
-                </div>
-                <div class="skill-item-detail">STL, Memory Pointers, Concurrency, gRPC</div>
-                <div class="skill-progress-track"><div class="skill-progress-bar" style="width: 95%;"></div></div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-item-header">
-                  <span class="skill-item-name">Python</span>
-                  <span class="skill-item-level">Advanced</span>
-                </div>
-                <div class="skill-item-detail">FastAPI, AsyncIO, PyTorch, NumPy</div>
-                <div class="skill-progress-track"><div class="skill-progress-bar" style="width: 92%;"></div></div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-item-header">
-                  <span class="skill-item-name">TypeScript / JS</span>
-                  <span class="skill-item-level">Advanced</span>
-                </div>
-                <div class="skill-item-detail">Next.js, Node.js, WebSockets, React</div>
-                <div class="skill-progress-track"><div class="skill-progress-bar" style="width: 90%;"></div></div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-item-header">
-                  <span class="skill-item-name">Go (Golang)</span>
-                  <span class="skill-item-level">Proficient</span>
-                </div>
-                <div class="skill-item-detail">Goroutines, Channels, Microservices</div>
-                <div class="skill-progress-track"><div class="skill-progress-bar" style="width: 82%;"></div></div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-item-header">
-                  <span class="skill-item-name">SQL</span>
-                  <span class="skill-item-level">Advanced</span>
-                </div>
-                <div class="skill-item-detail">PostgreSQL, Index Tuning, ACID, Query Plans</div>
-                <div class="skill-progress-track"><div class="skill-progress-bar" style="width: 88%;"></div></div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Category 2: Systems & Cloud -->
-          <div class="skill-category-card" data-category="systems">
-            <div class="skill-cat-header">
-              <div class="skill-cat-icon font-mono">☁</div>
-              <h3 class="skill-cat-title">Systems &amp; Cloud</h3>
-            </div>
-            <div class="skill-item-list">
-              <div class="skill-item">
-                <div class="skill-item-header">
-                  <span class="skill-item-name">Docker &amp; Containers</span>
-                  <span class="skill-item-level">Advanced</span>
-                </div>
-                <div class="skill-item-detail">Multi-stage builds, Container isolation, Compose</div>
-                <div class="skill-progress-track"><div class="skill-progress-bar" style="width: 90%;"></div></div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-item-header">
-                  <span class="skill-item-name">Redis</span>
-                  <span class="skill-item-level">Advanced</span>
-                </div>
-                <div class="skill-item-detail">Pub/Sub, Caching patterns, Rate-limiting</div>
-                <div class="skill-progress-track"><div class="skill-progress-bar" style="width: 88%;"></div></div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-item-header">
-                  <span class="skill-item-name">Apache Kafka</span>
-                  <span class="skill-item-level">Proficient</span>
-                </div>
-                <div class="skill-item-detail">Event streaming, Consumer groups, Partitions</div>
-                <div class="skill-progress-track"><div class="skill-progress-bar" style="width: 80%;"></div></div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-item-header">
-                  <span class="skill-item-name">Amazon Web Services</span>
-                  <span class="skill-item-level">Proficient (AWS-CCP)</span>
-                </div>
-                <div class="skill-item-detail">EC2, S3, RDS, Lambda, CloudWatch</div>
-                <div class="skill-progress-track"><div class="skill-progress-bar" style="width: 85%;"></div></div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Category 3: CS Fundamentals -->
-          <div class="skill-category-card" data-category="fundamentals">
-            <div class="skill-cat-header">
-              <div class="skill-cat-icon font-mono">λ</div>
-              <h3 class="skill-cat-title">CS Fundamentals</h3>
-            </div>
-            <div class="skill-item-list">
-              <div class="skill-item">
-                <div class="skill-item-header">
-                  <span class="skill-item-name">Data Structures &amp; Algorithms</span>
-                  <span class="skill-item-level">Advanced</span>
-                </div>
-                <div class="skill-item-detail">Graphs, DP, Trees, Segment Trees, Trie, 650+ Solved</div>
-                <div class="skill-progress-track"><div class="skill-progress-bar" style="width: 96%;"></div></div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-item-header">
-                  <span class="skill-item-name">System Design (HLD &amp; LLD)</span>
-                  <span class="skill-item-level">Proficient</span>
-                </div>
-                <div class="skill-item-detail">CAP Theorem, Microservices, Sharding, SOLID</div>
-                <div class="skill-progress-track"><div class="skill-progress-bar" style="width: 86%;"></div></div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-item-header">
-                  <span class="skill-item-name">POSIX Operating Systems</span>
-                  <span class="skill-item-level">Advanced</span>
-                </div>
-                <div class="skill-item-detail">Process Scheduling, IPC, Memory Paging, Mutexes</div>
-                <div class="skill-progress-track"><div class="skill-progress-bar" style="width: 90%;"></div></div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-item-header">
-                  <span class="skill-item-name">Computer Networking</span>
-                  <span class="skill-item-level">Proficient</span>
-                </div>
-                <div class="skill-item-detail">TCP/IP Handshake, HTTP/3, QUIC, DNS, Sockets</div>
-                <div class="skill-progress-track"><div class="skill-progress-bar" style="width: 88%;"></div></div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Category 4: DevOps & Tools -->
-          <div class="skill-category-card" data-category="tools">
-            <div class="skill-cat-header">
-              <div class="skill-cat-icon font-mono">⚡</div>
-              <h3 class="skill-cat-title">Developer Tooling</h3>
-            </div>
-            <div class="skill-item-list">
-              <div class="skill-item">
-                <div class="skill-item-header">
-                  <span class="skill-item-name">Git &amp; GitHub Actions</span>
-                  <span class="skill-item-level">Advanced</span>
-                </div>
-                <div class="skill-item-detail">Rebase, Cherry-pick, CI/CD automated workflows</div>
-                <div class="skill-progress-track"><div class="skill-progress-bar" style="width: 92%;"></div></div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-item-header">
-                  <span class="skill-item-name">Linux / GNU Coreutils</span>
-                  <span class="skill-item-level">Advanced</span>
-                </div>
-                <div class="skill-item-detail">Bash scripting, Systemd, Sed/Awk, Perf, GDB</div>
-                <div class="skill-progress-track"><div class="skill-progress-bar" style="width: 90%;"></div></div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-item-header">
-                  <span class="skill-item-name">Testing &amp; Profiling</span>
-                  <span class="skill-item-level">Proficient</span>
-                </div>
-                <div class="skill-item-detail">GoogleTest, Valgrind, Postman, Jest</div>
-                <div class="skill-progress-track"><div class="skill-progress-bar" style="width: 84%;"></div></div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ====================================================================
-         Featured Engineering Projects
-         ==================================================================== -->
-    <section class="section" id="projects" style="background: var(--bg-secondary);">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">SELECTED PORTFOLIO</span>
-          <h2 class="section-title">Featured Engineering Builds</h2>
-          <p class="section-subtitle">
-            Rigorous projects built from scratch to solve real performance, distributed synchronization, and architectural problems.
-          </p>
-        </div>
-
-        <!-- Project Filter Buttons -->
-        <div class="skills-filter-tabs" id="project-filter-tabs">
-          <button class="filter-tab-btn active" data-filter="all">All Projects</button>
-          <button class="filter-tab-btn" data-filter="Systems & Cloud">Systems &amp; Cloud</button>
-          <button class="filter-tab-btn" data-filter="Full-Stack">Full-Stack</button>
-          <button class="filter-tab-btn" data-filter="AI & Systems">AI &amp; Systems</button>
-        </div>
-
-        <div class="projects-grid" id="projects-grid-container">
-          <!-- Project 1: Distributed Raft KV Store -->
-          <div class="project-card" data-category="Systems & Cloud">
-            <div class="project-media-wrapper">
-              <img src="assets/project-distributed.svg" alt="Distributed Raft KV Store Diagram" class="project-media-img">
-              <span class="project-featured-badge">FEATURED BUILD</span>
-              <span class="project-category-badge">Systems &amp; Cloud</span>
-            </div>
-            <div class="project-body">
-              <h3 class="project-title">Distributed Key-Value Engine with Raft Consensus</h3>
-              <div class="project-metrics-banner">
-                <span>⚡ Sub-2ms commit latency • 99.99% availability</span>
-              </div>
-              <p class="project-summary">
-                Architected and implemented a distributed, replicated key-value storage engine in modern C++20 utilizing the Raft consensus algorithm. Built to survive node crashes, network partitions, and split-brain scenarios with zero data loss.
-              </p>
-              <div class="project-tech-tags">
-                <span class="tech-tag">C++20</span>
-                <span class="tech-tag">gRPC</span>
-                <span class="tech-tag">Raft Protocol</span>
-                <span class="tech-tag">Protobuf</span>
-                <span class="tech-tag">Docker</span>
-                <span class="tech-tag">CMake</span>
-              </div>
-              <div class="project-actions">
-                <button class="btn btn-outline open-project-modal-btn" data-project-id="raft-kv-store">
-                  <span>Architecture Details</span>
-                  <span>⚙</span>
-                </button>
-                <div style="display: flex; gap: 1rem;">
-                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link" title="Source Code">
-                    <span>GitHub</span> ↗
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Project 2: MedPulse ICU Telemetry -->
-          <div class="project-card" data-category="Full-Stack">
-            <div class="project-media-wrapper">
-              <img src="assets/project-medpulse.svg" alt="MedPulse Telemetry Dashboard" class="project-media-img">
-              <span class="project-featured-badge">FEATURED BUILD</span>
-              <span class="project-category-badge">Full-Stack</span>
-            </div>
-            <div class="project-body">
-              <h3 class="project-title">MedPulse: Real-Time ICU Telemetry Pipeline</h3>
-              <div class="project-metrics-banner">
-                <span>⚡ 15,000+ msgs/sec • 12ms WebSocket broadcast</span>
-              </div>
-              <p class="project-summary">
-                An event-driven hospital telemetry platform streaming high-frequency biometric feeds (ECG waveforms, SpO2, arterial pressure) via distributed Apache Kafka partitions with automated anomaly detection.
-              </p>
-              <div class="project-tech-tags">
-                <span class="tech-tag">TypeScript</span>
-                <span class="tech-tag">Next.js</span>
-                <span class="tech-tag">Go (Golang)</span>
-                <span class="tech-tag">Apache Kafka</span>
-                <span class="tech-tag">PostgreSQL</span>
-                <span class="tech-tag">Redis</span>
-              </div>
-              <div class="project-actions">
-                <button class="btn btn-outline open-project-modal-btn" data-project-id="medpulse-telemetry">
-                  <span>Architecture Details</span>
-                  <span>⚙</span>
-                </button>
-                <div style="display: flex; gap: 1rem;">
-                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link" title="Source Code">
-                    <span>GitHub</span> ↗
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Project 3: AlgoVisual Engine -->
-          <div class="project-card" data-category="Full-Stack">
-            <div class="project-media-wrapper">
-              <img src="assets/project-algovisual.svg" alt="AlgoVisual Engine Diagram" class="project-media-img">
-              <span class="project-category-badge">Full-Stack</span>
-            </div>
-            <div class="project-body">
-              <h3 class="project-title">AlgoVisual: Interactive Graph &amp; Sorting Engine</h3>
-              <div class="project-metrics-banner">
-                <span>⚡ 40,000+ Student Visits • 60 FPS Web Workers</span>
-              </div>
-              <p class="project-summary">
-                A pedagogical browser platform visualizing complex graph traversals (Dijkstra, A*, Tarjan's SCC, Bellman-Ford) and sorting algorithms step-by-step with real-time state step-through, breakpoints, and code traces.
-              </p>
-              <div class="project-tech-tags">
-                <span class="tech-tag">React</span>
-                <span class="tech-tag">TypeScript</span>
-                <span class="tech-tag">HTML5 Canvas</span>
-                <span class="tech-tag">Web Workers</span>
-                <span class="tech-tag">WebAssembly</span>
-              </div>
-              <div class="project-actions">
-                <button class="btn btn-outline open-project-modal-btn" data-project-id="algovisual-engine">
-                  <span>Architecture Details</span>
-                  <span>⚙</span>
-                </button>
-                <div style="display: flex; gap: 1rem;">
-                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link" title="Source Code">
-                    <span>GitHub</span> ↗
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Project 4: NeuralQuery Hybrid RAG -->
-          <div class="project-card" data-category="AI & Systems">
-            <div class="project-media-wrapper">
-              <img src="assets/project-neuralquery.svg" alt="NeuralQuery RAG Flow Diagram" class="project-media-img">
-              <span class="project-category-badge">AI &amp; Systems</span>
-            </div>
-            <div class="project-body">
-              <h3 class="project-title">NeuralQuery: Hybrid Dense-Sparse Document RAG</h3>
-              <div class="project-metrics-banner">
-                <span>⚡ 0.94 MRR Accuracy • 3x Latency Improvement</span>
-              </div>
-              <p class="project-summary">
-                Engineered a hybrid retrieval system coupling dense semantic embeddings with sparse BM25 lexical ranking for technical RFC documents, providing verifiable citations and low-hallucination answers.
-              </p>
-              <div class="project-tech-tags">
-                <span class="tech-tag">Python</span>
-                <span class="tech-tag">FastAPI</span>
-                <span class="tech-tag">FAISS</span>
-                <span class="tech-tag">LangChain</span>
-                <span class="tech-tag">PyTorch</span>
-                <span class="tech-tag">Docker</span>
-              </div>
-              <div class="project-actions">
-                <button class="btn btn-outline open-project-modal-btn" data-project-id="neural-query-rag">
-                  <span>Architecture Details</span>
-                  <span>⚙</span>
-                </button>
-                <div style="display: flex; gap: 1rem;">
-                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link" title="Source Code">
-                    <span>GitHub</span> ↗
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ====================================================================
-         Work Experience & Research Internships
-         ==================================================================== -->
-    <section class="section" id="experience">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">PROFESSIONAL TRAJECTORY</span>
-          <h2 class="section-title">Experience &amp; Research Labs</h2>
-          <p class="section-subtitle">
-            Hands-on software engineering internships, systems lab research, and undergraduate technical leadership.
-          </p>
-        </div>
-
-        <div class="experience-list">
-          <!-- Experience Item 1 -->
-          <div class="experience-card">
-            <div class="exp-header">
-              <div>
-                <h3 class="exp-role">Software Engineering Intern (Distributed Platforms)</h3>
-                <div class="exp-org">CloudScale Technologies Pvt. Ltd.</div>
-              </div>
-              <div class="exp-meta">
-                <span class="exp-period">May 2025 — July 2025 (Summer)</span>
-                <span class="exp-location">Bengaluru, India (Hybrid)</span>
-              </div>
-            </div>
-
-            <ul class="exp-points">
-              <li>Spearheaded the redesign of internal microservice rate-limiters using Redis token-bucket algorithms, decreasing p99 latency by 34% across 12M daily API transactions.</li>
-              <li>Constructed automated CI/CD pipelines in GitHub Actions and wrote comprehensive integration tests boosting codebase coverage from 68% to 91%.</li>
-              <li>Authored technical RFC and engineering specifications for telemetry migration from monolithic log files to OpenTelemetry and distributed Jaeger tracing.</li>
-            </ul>
-
-            <div class="exp-tech-stack">
-              <span class="exp-tech-label">Technologies:</span>
-              <span class="tech-tag">Go</span>
-              <span class="tech-tag">Redis</span>
-              <span class="tech-tag">Docker</span>
-              <span class="tech-tag">OpenTelemetry</span>
-              <span class="tech-tag">PostgreSQL</span>
-              <span class="tech-tag">GitHub Actions</span>
-            </div>
-          </div>
-
-          <!-- Experience Item 2 -->
-          <div class="experience-card">
-            <div class="exp-header">
-              <div>
-                <h3 class="exp-role">Undergraduate Research Assistant</h3>
-                <div class="exp-org">High Performance Computing &amp; Systems Lab</div>
-              </div>
-              <div class="exp-meta">
-                <span class="exp-period">Aug 2024 — Present</span>
-                <span class="exp-location">University Campus</span>
-              </div>
-            </div>
-
-            <ul class="exp-points">
-              <li>Investigating cache coherence protocols and memory bandwidth contention on multi-core NUMA architectures under faculty mentorship.</li>
-              <li>Authored benchmarking harness in C++ comparing synchronization primitives (Spinlocks, Futexes, and Read-Copy-Update).</li>
-              <li>Co-authoring a technical workshop paper targeting an IEEE/ACM undergraduate research symposium.</li>
-            </ul>
-
-            <div class="exp-tech-stack">
-              <span class="exp-tech-label">Technologies:</span>
-              <span class="tech-tag">C++20</span>
-              <span class="exp-tech-label">POSIX Threads</span>
-              <span class="tech-tag">Linux Perf</span>
-              <span class="tech-tag">Valgrind</span>
-              <span class="tech-tag">Numactl</span>
-            </div>
-          </div>
-
-          <!-- Experience Item 3 -->
-          <div class="experience-card">
-            <div class="exp-header">
-              <div>
-                <h3 class="exp-role">President &amp; Technical Head</h3>
-                <div class="exp-org">ACM Student Chapter &amp; Developer Society</div>
-              </div>
-              <div class="exp-meta">
-                <span class="exp-period">June 2024 — Present</span>
-                <span class="exp-location">Academic Campus</span>
-              </div>
-            </div>
-
-            <ul class="exp-points">
-              <li>Directing a core executive committee of 28 engineering student developers organizing annual flagship hackathons with 1,200+ nationwide participants.</li>
-              <li>Curated and delivered 14 hands-on workshops on Git workflows, Data Structures, Linux shell mastery, and Docker fundamentals to 120+ first-year engineers.</li>
-            </ul>
-
-            <div class="exp-tech-stack">
-              <span class="exp-tech-label">Domain:</span>
-              <span class="tech-tag">Leadership</span>
-              <span class="tech-tag">Curriculum Design</span>
-              <span class="tech-tag">Mentorship</span>
-              <span class="tech-tag">Public Speaking</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ====================================================================
-         Honors, Competitions & Certifications
-         ==================================================================== -->
-    <section class="section" id="achievements" style="background: var(--bg-secondary);">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">DISTINCTIONS &amp; RECOGNITION</span>
-          <h2 class="section-title">Honors, Ratings &amp; Certifications</h2>
-          <p class="section-subtitle">
-            Demonstrated competitive excellence in national hackathons, algorithmic coding platforms, and industry cloud standards.
-          </p>
-        </div>
-
-        <div class="achievements-grid">
-          <div class="achievement-card">
-            <span class="achievement-badge-year">2024 • 1ST PLACE WINNER</span>
-            <h3 class="achievement-title">Smart India Hackathon (SIH)</h3>
-            <span class="achievement-org">Ministry of Education &amp; Innovation Cell</span>
-            <p class="achievement-desc">
-              Built an autonomous offline-first emergency relief logistics coordinator across 36 hours of non-stop development, awarded 1st Prize nationally.
-            </p>
-          </div>
-
-          <div class="achievement-card">
-            <span class="achievement-badge-year">2024 — PRESENT • TOP 2.5%</span>
-            <h3 class="achievement-title">Knight on LeetCode</h3>
-            <span class="achievement-org">Peak Rating: 2,054 • 650+ Problems</span>
-            <p class="achievement-desc">
-              Demonstrated mastery across advanced graph algorithms, dynamic programming, segment trees, and system design patterns.
-            </p>
-          </div>
-
-          <div class="achievement-card">
-            <span class="achievement-badge-year">2023, 2024, 2025 • ACADEMIC MERIT</span>
-            <h3 class="achievement-title">Dean's List of Honor</h3>
-            <span class="achievement-org">Institute Academic Council</span>
-            <p class="achievement-desc">
-              Awarded to the top 5 percentile students for sustained semester CGPA exceeding 9.20 across five consecutive academic terms.
-            </p>
-          </div>
-
-          <div class="achievement-card">
-            <span class="achievement-badge-year">2024 • INDUSTRY ACCREDITATION</span>
-            <h3 class="achievement-title">AWS Certified Cloud Practitioner</h3>
-            <span class="achievement-org">Amazon Web Services (AWS-CCP)</span>
-            <p class="achievement-desc">
-              Validation ID: AWS-CCP-78291823. Core architectural competencies in cloud infrastructure, security, IAM, and high-availability patterns.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ====================================================================
-         Interactive UNIX Developer Terminal
-         ==================================================================== -->
-    <section class="section" id="terminal">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">ENGINEER'S CONSOLE</span>
-          <h2 class="section-title">Interactive UNIX Terminal</h2>
-          <p class="section-subtitle">
-            Prefer CLI over clicking? Query academic credentials, projects, and contact channels in an emulated shell.
-          </p>
-        </div>
-
-        <div class="terminal-interactive-wrapper">
-          <div class="terminal-interactive">
-            <div class="terminal-header">
-              <div class="terminal-dots">
-                <span class="terminal-dot red"></span>
-                <span class="terminal-dot yellow"></span>
-                <span class="terminal-dot green"></span>
-              </div>
-              <span class="terminal-title">guest@aarav-sharma-portfolio: ~/bin/sh</span>
-              <span class="terminal-badge font-mono">BASH v5.2</span>
-            </div>
-
-            <!-- Terminal Output Area -->
-            <div class="interactive-screen" id="terminal-screen">
-              <div class="terminal-output">
-<span class="prompt-prefix">aarav-terminal (v2.6.0)</span> — Classical Scholastic Architecture
-Type <span class="syntax-number">'help'</span> to see available commands or click the shortcuts below.
-              </div>
-              <div id="terminal-history"></div>
-
-              <!-- Active Command Line Prompt -->
-              <div class="terminal-prompt-line">
-                <span class="terminal-prompt-label">guest@portfolio:~$</span>
-                <input type="text" class="terminal-input" id="terminal-input" autocomplete="off" spellcheck="false" placeholder="type 'help' or 'about'..." aria-label="Terminal Command Input">
-              </div>
-            </div>
-
-            <!-- Quick Pill Buttons for Instant Clicks -->
-            <div class="terminal-quick-buttons">
-              <span style="font-size: 0.75rem; color: var(--text-muted); font-family: var(--font-mono); margin-right: 0.5rem; align-self: center;">Quick commands:</span>
-              <button class="quick-cmd-pill" data-cmd="help">help</button>
-              <button class="quick-cmd-pill" data-cmd="about">about</button>
-              <button class="quick-cmd-pill" data-cmd="edu">edu</button>
-              <button class="quick-cmd-pill" data-cmd="skills">skills</button>
-              <button class="quick-cmd-pill" data-cmd="projects">projects</button>
-              <button class="quick-cmd-pill" data-cmd="stats">stats</button>
-              <button class="quick-cmd-pill" data-cmd="contact">contact</button>
-              <button class="quick-cmd-pill" data-cmd="sudo hire" style="color: var(--accent-gold); border-color: var(--border-gold);">sudo hire</button>
-              <button class="quick-cmd-pill" data-cmd="clear" style="color: var(--text-muted);">clear</button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ====================================================================
-         Contact Section (Stationery / Letter Aesthetic)
-         ==================================================================== -->
-    <section class="section" id="contact">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">COMMUNICATIONS</span>
-          <h2 class="section-title">Initiate Dialogue</h2>
-          <p class="section-subtitle">
-            Open for Software Engineering Internships (Summer 2026), New Grad Roles (2027), and collaborative systems research.
+            Open to Android, Java, and Web Development internships, collaborative projects, and technical discussions.
           </p>
         </div>
 
         <div class="contact-grid">
-          <!-- Contact Info Card -->
-          <div class="contact-info-card">
-            <div class="contact-crest-header">
-              <img src="assets/crest.svg" alt="Monogram Crest" style="width: 48px; height: 48px;">
-              <div>
-                <h3 class="contact-info-title font-editorial">Aarav V. Sharma</h3>
-                <p class="font-mono" style="font-size: 0.8rem; color: var(--accent-gold);">B.Tech in Computer Science</p>
-              </div>
-            </div>
-
-            <p style="font-size: 0.95rem; margin-bottom: 1.5rem;">
-              Whether you represent an engineering team tackling hard scalability challenges, an academic research group, or simply wish to discuss distributed consensus protocols, I welcome your inquiry.
+          <div class="soft-card contact-info-card">
+            <h3>Direct Channels</h3>
+            <p class="card-desc">
+              Feel free to reach out via email or connect on GitHub and LinkedIn. I typically respond within 24 hours.
             </p>
 
-            <div class="contact-channels">
-              <div class="channel-item">
-                <div class="channel-icon font-mono">✉</div>
-                <div>
-                  <div class="channel-label">University Email</div>
-                  <a href="mailto:aarav.sharma.cse@alumni.edu" class="channel-value">aarav.sharma.cse@alumni.edu</a>
-                </div>
+            <div class="contact-list">
+              <div class="contact-item">
+                <span class="contact-label">Email</span>
+                <a href="mailto:shivamprajapati2006@gmail.com" class="contact-value">shivamprajapati2006@gmail.com</a>
               </div>
-
-              <div class="channel-item">
-                <div class="channel-icon font-mono">📍</div>
-                <div>
-                  <div class="channel-label">Academic Campus &amp; Location</div>
-                  <div class="channel-value">Bengaluru / New Delhi, India (Open to Global Relocation)</div>
-                </div>
+              <div class="contact-item">
+                <span class="contact-label">University</span>
+                <span class="contact-value">Sharda University, Agra</span>
               </div>
-
-              <div class="channel-item">
-                <div class="channel-icon font-mono">⚡</div>
-                <div>
-                  <div class="channel-label">Recruitment Status</div>
-                  <div class="channel-value" style="color: var(--accent-emerald);">Actively Interviewing for SDE 2026/2027</div>
-                </div>
+              <div class="contact-item">
+                <span class="contact-label">Hometown</span>
+                <span class="contact-value">Jhansi, Uttar Pradesh, India</span>
               </div>
             </div>
 
-            <!-- Social Links Bar -->
-            <div class="social-links-bar">
-              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-btn" title="GitHub Profile">
-                <span>GH</span>
-              </a>
-              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-btn" title="LinkedIn Profile">
-                <span>IN</span>
-              </a>
-              <a href="https://leetcode.com" target="_blank" rel="noopener noreferrer" class="social-btn" title="LeetCode Competitive Profile">
-                <span>LC</span>
-              </a>
-              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-btn" title="Twitter / X">
-                <span>𝕏</span>
-              </a>
+            <div class="social-row">
+              <a href="https://github.com/ShivamPrajapati-7" target="_blank" rel="noopener noreferrer"
+                class="social-pill">GitHub</a>
+              <a href="https://www.linkedin.com/in/prajapatishivam07/" target="_blank" rel="noopener noreferrer"
+                class="social-pill">LinkedIn</a>
+              <a href="https://1drv.ms/b/c/06a5d13854c0d26c/IQByTWa-ZeIfS48166P0VfZKAcPEqFKuuFQtYDLXaAeKmOA?e=PramWe"
+                target="_blank" rel="noopener noreferrer" class="social-pill">Resume</a>
             </div>
           </div>
 
-          <!-- Contact Stationery Form -->
-          <div class="contact-form-container">
-            <form id="contact-form">
+          <form class="soft-card contact-form" id="contact-form" novalidate>
+            <h3>Send a Message</h3>
+            <div class="form-row">
               <div class="form-group">
-                <label for="contact-name" class="form-label">FULL NAME / SENDER</label>
-                <input type="text" id="contact-name" class="form-input" placeholder="e.g. Dr. Eleanor Vance or Jane Doe" required>
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="Full Name" required />
               </div>
-
               <div class="form-group">
-                <label for="contact-email" class="form-label">ORGANIZATION / RETURN EMAIL</label>
-                <input type="email" id="contact-email" class="form-input" placeholder="e.g. recruiter@techcorp.com" required>
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required />
               </div>
+            </div>
 
-              <div class="form-group">
-                <label for="contact-subject" class="form-label">SUBJECT OF INQUIRY</label>
-                <input type="text" id="contact-subject" class="form-input" placeholder="e.g. Summer SDE Internship Opportunity" required>
-              </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Internship Opportunity / Project Inquiry"
+                required />
+            </div>
 
-              <div class="form-group">
-                <label for="contact-message" class="form-label">COMMUNICATION / MESSAGE</label>
-                <textarea id="contact-message" class="form-textarea" placeholder="Detail your project, role, or discussion topic..." required></textarea>
-              </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Write your message here..."
+                required></textarea>
+            </div>
 
-              <button type="submit" class="btn btn-primary" style="width: 100%;">
-                <span>DISPATCH MESSAGE</span>
-                <span>✉</span>
-              </button>
-            </form>
-          </div>
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary" id="submit-btn">Send Message</button>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- ======================================================================
-       Project Details Modal (Architecture Deep-Dive)
-       ====================================================================== -->
-  <div class="modal-overlay" id="project-modal" aria-hidden="true" role="dialog">
-    <div class="modal-container">
-      <button class="modal-close-btn" id="modal-close-btn" aria-label="Close modal">✕</button>
-      <div id="project-modal-content">
-        <!-- Injected via JavaScript -->
-      </div>
-    </div>
-  </div>
-
-  <!-- ======================================================================
-       Curriculum Vitae / Resume Modal
-       ====================================================================== -->
-  <div class="modal-overlay" id="resume-modal" aria-hidden="true" role="dialog">
-    <div class="modal-container" style="max-width: 850px;">
-      <button class="modal-close-btn" id="resume-modal-close-btn" aria-label="Close modal">✕</button>
-      
-      <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border-gold); padding-bottom: 1.5rem; margin-bottom: 1.5rem;">
-        <div>
-          <h2 class="font-editorial" style="font-size: 2rem;">Curriculum Vitae Preview</h2>
-          <p class="font-mono" style="font-size: 0.85rem; color: var(--accent-gold);">Aarav V. Sharma • B.Tech CSE (CGPA: 9.38/10.0)</p>
-        </div>
-        <button class="btn btn-primary" onclick="window.print();" style="padding: 0.6rem 1.2rem; font-size: 0.85rem;">
-          <span>PRINT / SAVE PDF</span>
-          <span>🖨</span>
-        </button>
-      </div>
-
-      <div style="font-size: 0.92rem; line-height: 1.7; display: flex; flex-direction: column; gap: 1.5rem;">
-        <!-- Resume Summary -->
-        <div>
-          <h3 class="font-display-crest" style="font-size: 1.1rem; color: var(--accent-gold); margin-bottom: 0.5rem; letter-spacing: 0.05em;">EXECUTIVE SUMMARY</h3>
-          <p>
-            Final-year Computer Science &amp; Engineering undergraduate with sustained academic distinction (CGPA 9.38/10.0, Top 3%). Strong foundations in Data Structures &amp; Algorithms, POSIX Operating Systems, Distributed Consensus protocols, and Full-Stack scalable web development. Proven track record in competitive programming (LeetCode Knight, 2054 rating) and national hackathon victories.
-          </p>
-        </div>
-
-        <!-- Resume Education -->
-        <div>
-          <h3 class="font-display-crest" style="font-size: 1.1rem; color: var(--accent-gold); margin-bottom: 0.5rem; letter-spacing: 0.05em;">ACADEMIC QUALIFICATIONS</h3>
-          <div style="margin-bottom: 0.8rem;">
-            <strong>Bachelor of Technology (B.Tech) in Computer Science &amp; Engineering</strong> — <em>2023–2027</em><br>
-            <span style="color: var(--text-muted);">National Institute of Technology / Premier Engineering University</span> — <strong>CGPA: 9.38 / 10.0 (Dean's Merit List)</strong>
-          </div>
-          <div>
-            <strong>CBSE Class XII (Physics, Chemistry, Mathematics, Computer Science)</strong> — <em>2023</em><br>
-            <span style="color: var(--text-muted);">Delhi Public School, R.K. Puram</span> — <strong>Score: 97.4% (Merit in Math &amp; CS)</strong>
-          </div>
-        </div>
-
-        <!-- Resume Experience -->
-        <div>
-          <h3 class="font-display-crest" style="font-size: 1.1rem; color: var(--accent-gold); margin-bottom: 0.5rem; letter-spacing: 0.05em;">ENGINEERING EXPERIENCE</h3>
-          <div style="margin-bottom: 0.8rem;">
-            <strong>Software Engineering Intern</strong> | CloudScale Technologies (Summer 2025)<br>
-            <span style="color: var(--text-secondary);">Redesigned microservices rate-limiter using Redis token-bucket; reduced p99 latency by 34% on 12M daily requests. Built CI/CD pipelines boosting code coverage to 91%.</span>
-          </div>
-          <div>
-            <strong>Undergraduate Research Assistant</strong> | HPC &amp; Distributed Systems Lab (2024–Present)<br>
-            <span style="color: var(--text-secondary);">Authored C++ benchmarking harness evaluating memory bandwidth contention on multi-core NUMA systems.</span>
-          </div>
-        </div>
-
-        <!-- Resume Skills -->
-        <div>
-          <h3 class="font-display-crest" style="font-size: 1.1rem; color: var(--accent-gold); margin-bottom: 0.5rem; letter-spacing: 0.05em;">CORE COMPETENCIES</h3>
-          <p>
-            <strong>Languages:</strong> C++20, Python, Go, Java, TypeScript, JavaScript, SQL, Bash.<br>
-            <strong>Systems &amp; Cloud:</strong> Docker, Kubernetes, AWS, Redis, Apache Kafka, PostgreSQL, Nginx.<br>
-            <strong>Theory:</strong> Advanced Algorithms, System Design, Operating Systems, Computer Networks.
-          </p>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Toast Container -->
-  <div class="toast-container" id="toast-container"></div>
-
-  <!-- ======================================================================
-       Classical Footer
-       ====================================================================== -->
   <footer class="site-footer">
-    <div class="container">
-      <div class="footer-top">
-        <div class="brand">
-          <img src="assets/crest.svg" alt="Monogram Crest" class="brand-crest">
-          <div class="brand-text">
-            <span class="brand-name">AARAV <span>SHARMA</span></span>
-            <span class="brand-sub">B.Tech Computer Science &amp; Engineering</span>
-          </div>
-        </div>
-
-        <div class="footer-motto">
-          "Scientia et Labore — Through Knowledge and Effort"
-        </div>
-
-        <button class="back-to-top-btn" id="back-to-top-btn" aria-label="Return to top" title="Return to top of page">
-          ↑
-        </button>
-      </div>
-
-      <div class="footer-bottom">
-        <div>
-          &copy; 2026 Aarav V. Sharma. All engineering rights reserved.
-        </div>
-        <div class="font-mono" style="font-size: 0.78rem;">
-          Designed with Classic Oxford Navy &amp; Academic Ivory • Set in Cinzel, Cormorant, Plus Jakarta &amp; JetBrains Mono
-        </div>
-      </div>
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Shivam Prajapati. B.Tech CSE Portfolio.</p>
+      <a href="#intro" class="text-link">Back to top &uarr;</a>
     </div>
   </footer>
 
-  <!-- Scripts -->
-  <script src="js/data.js"></script>
-  <script src="js/main.js"></script>
+  <!-- Typed.js & EmailJS SDK -->
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="script.js"></script>
 </body>
+
 </html>
