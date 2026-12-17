@@ -289,7 +289,8 @@ main {
    ========================================================= */
 .intro-section {
   position: relative;
-  min-height: 88vh;
+  min-height: 100vh;
+  min-height: 100dvh;
   background-color: #ffffff;
   padding: 28px 0 64px;
   display: flex;
@@ -371,7 +372,7 @@ main {
   font-weight: 700;
   line-height: 1.12;
   color: var(--text-primary);
-  margin-bottom: 18px;
+  margin-bottom: 14px;
   letter-spacing: -0.02em;
 }
 
@@ -384,10 +385,14 @@ main {
 }
 
 .hero-subtitle {
-  font-size: 1.06rem;
-  color: var(--text-secondary);
-  max-width: 540px;
-  margin-bottom: 30px;
+  font-family: var(--font-sans);
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1.55;
+  letter-spacing: 0;
+  color: #b68453;
+  max-width: 520px;
+  margin-bottom: 28px;
 }
 
 .hero-role-highlight {
@@ -1601,7 +1606,7 @@ main {
   }
 
   .intro-section {
-    min-height: auto;
+    min-height: 100svh;
     padding-top: 20px;
   }
 
